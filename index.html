@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="长安金矿网络互联可视化：矿部、选厂、尾矿库三维模型与线路查看。"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      sizes="any"
+      href="/Mine_network_web/branding/changan-mark.svg"
+    />
+    <title>矿部 · 长安金矿</title>
+    <script type="module" crossorigin src="/Mine_network_web/assets/index-k1Ik8eYD.js"></script>
+    <link rel="modulepreload" crossorigin href="/Mine_network_web/assets/three-2PeiDCew.js">
+    <link rel="stylesheet" crossorigin href="/Mine_network_web/assets/index-JAm8tTE2.css">
+  </head>
+  <body>
+    <main id="app">
+      <header class="topbar">
+        <div class="site-brand">
+          <img
+            class="brand-logo"
+            src="/Mine_network_web/branding/changan-mark.svg"
+            width="48"
+            height="48"
+            alt=""
+          />
+          <div class="brand-copy">
+            <p class="eyebrow">矿山网络 / 矿部</p>
+            <h1>长安金矿</h1>
+          </div>
+        </div>
+        <div class="header-tools">
+          <span class="live" role="status"
+            ><i aria-hidden="true"></i>
+            <span id="model-status">正在加载矿部模型…</span></span
+          >
+          <button
+            id="scene-focus-toggle"
+            class="toolbar-button"
+            type="button"
+            aria-pressed="false"
+            title="收起辅助面板，保留模型与导航"
+          >
+            专注模型
+          </button>
+          <button
+            id="navigation-toggle"
+            class="toolbar-button"
+            type="button"
+            aria-expanded="false"
+            aria-controls="scene-navigation"
+          >
+            菜单
+          </button>
+        </div>
+      </header>
+
+      <nav
+        id="scene-navigation"
+        class="scene-toolbar"
+        aria-label="场景查看工具"
+      >
+        <button
+          id="area-directory"
+          class="toolbar-button"
+          aria-haspopup="dialog"
+        >
+          区域模型
+        </button>
+        <button
+          id="network-entry"
+          class="toolbar-button"
+          aria-haspopup="dialog"
+        >
+          线路可视化
+        </button>
+        <button id="business-systems-entry" class="toolbar-button">
+          业务系统
+        </button>
+        <button id="room-entry" class="toolbar-button" disabled>
+          一楼机房
+        </button>
+        <div id="room-selector" class="room-selector" hidden>
+          <button id="room-menu-toggle" class="toolbar-button" type="button">
+            机房选择
+          </button>
+          <div id="room-menu" class="room-selector-menu" hidden></div>
+        </div>
+      </nav>
+
+      <section
+        class="room-context"
+        id="room-context"
+        aria-label="当前机房"
+        hidden
+      >
+        <button id="return-area" class="toolbar-button" type="button">
+          返回区域
+        </button>
+        <span id="current-room-name"></span>
+        <button
+          id="room-panel-toggle"
+          class="toolbar-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="scene-sidebar"
+        >
+          设备与接口
+        </button>
+      </section>
+
+      <nav class="camera-toolbar" aria-label="视角工具">
+        <button id="model-variant" class="toolbar-button" hidden>
+          查看旧版矿部
+        </button>
+        <button
+          id="view-overview"
+          class="toolbar-button"
+          title="重置到当前区域总览视角"
+        >
+          重置总览
+        </button>
+        <button id="view-back" class="toolbar-button" disabled>上一视角</button>
+        <button id="view-primary" class="toolbar-button" hidden>
+          主体近景
+        </button>
+        <button id="view-top" class="toolbar-button">俯视对照</button>
+      </nav>
+
+      <details class="camera-help">
+        <summary>操作指南</summary>
+        <dl>
+          <div>
+            <dt>左键拖动</dt>
+            <dd>旋转模型</dd>
+          </div>
+          <div>
+            <dt>右键拖动</dt>
+            <dd>平移视角</dd>
+          </div>
+          <div>
+            <dt>鼠标滚轮</dt>
+            <dd>平滑缩放</dd>
+          </div>
+          <div>
+            <dt>双击模型</dt>
+            <dd>聚焦观察</dd>
+          </div>
+          <div class="touch-help">
+            <dt>单指拖动</dt>
+            <dd>旋转模型</dd>
+          </div>
+          <div class="touch-help">
+            <dt>双指操作</dt>
+            <dd>缩放、平移</dd>
+          </div>
+        </dl>
+      </details>
+      <output id="camera-status" class="camera-status"
+        >观察中心：区域总览</output
+      >
+
+      <aside
+        class="scene-sidebar"
+        id="scene-sidebar"
+        data-panel="devices"
+        aria-label="场景与设备面板"
+      >
+        <div class="sidebar-tabs" role="tablist" aria-label="机房信息">
+          <button
+            id="devices-tab"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            aria-controls="room-panel-host"
+          >
+            设备目录
+          </button>
+          <button
+            id="details-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="scene-details"
+            tabindex="-1"
+          >
+            接口详情
+          </button>
+          <button
+            id="close-room-panel"
+            type="button"
+            aria-label="收起设备与接口面板"
+          >
+            收起
+          </button>
+        </div>
+        <div
+          id="room-panel-host"
+          role="tabpanel"
+          aria-labelledby="devices-tab"
+        ></div>
+        <details class="scene-details" id="scene-details" open>
+          <summary>场景信息</summary>
+          <div class="scene-details-body">
+            <aside class="legend" aria-label="图例">
+              <strong>矿部 · 道路分离版</strong>
+              <label class="network-toggle"
+                ><input id="network-toggle" type="checkbox" />
+                显示网络示意</label
+              >
+              <small>建筑高度与地形为估算</small>
+              <span><i class="dot green"></i> 在线设备</span>
+              <span><i class="dot orange"></i> 光缆路径</span>
+              <span><i class="dot red"></i> 告警设备</span>
+            </aside>
+
+            <section id="info" class="info-panel" aria-live="polite">
+              <p class="eyebrow">操作提示</p>
+              <h2>点击场景中的设备</h2>
+              <p>
+                左键绕焦点旋转，滚轮按鼠标位置平滑缩放，双击模型表面聚焦，右键平移。
+              </p>
+            </section>
+          </div>
+        </details>
+      </aside>
+
+      <div id="scene" aria-label="三维矿山场景"></div>
+      <dialog id="area-dialog" aria-labelledby="area-dialog-title">
+        <p class="eyebrow">长安金矿 / 区域导航</p>
+        <h2 id="area-dialog-title">区域模型目录</h2>
+        <p>选择区域查看三维模型，或通过“机房选择”进入设备内部。</p>
+        <div id="area-list" class="area-list"></div>
+        <div class="area-network-note">
+          <strong>跨区域网络连接</strong>
+          <p>
+            “线路可视化”查看已登记互联，“业务系统”按用途透视设备与线路。地理位置及线路仅为示意，非实测敷设路径。
+          </p>
+        </div>
+        <button id="close-areas" class="action-button">返回当前区域</button>
+      </dialog>
+    </main>
+  </body>
+</html>

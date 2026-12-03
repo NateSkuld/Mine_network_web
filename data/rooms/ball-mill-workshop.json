@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "id": "xuanchang-ball-mill-workshop",
+  "areaId": "xuanchang",
+  "areaName": "选厂",
+  "locationLabel": "选厂 / 球磨车间",
+  "name": "球磨车间壁挂机柜",
+  "modelUrl": "/models/xuanchang-ball-mill-workshop.glb",
+  "sourcePhotos": ["IMG_7035.jpeg", "IMG_7034.jpeg"],
+  "dimensionsStatus": "photo-estimate",
+  "interfaceCutaway": true,
+  "roomSizeMetres": [2.2, 1.6, 2.7],
+  "layoutNote": "白色壁挂箱 · 实心右铰链柜门\n箱体尺寸、12U及设备配置均为照片暂拟",
+  "description": "依据现场照片重建球磨车间的壁挂监控配电柜。白色箱体通过背面支架固定在墙上，右侧实心金属门可开合；上部两台交换机、中层小型网络设备与转换组件、下部供电及适配器分别建模。装饰线缆仅还原外观，不代表真实连接。尺寸、U位、设备身份及全部网络资料待逐台核实。",
+  "views": {
+    "overview": { "position": [0.9, 1.93, 1.7], "target": [-0.15, 1.45, -0.44] }
+  },
+  "exterior": {
+    "anchorId": "xuanchang-ball-mill-workshop-anchor-v2",
+    "buildingId": "xuanchang-level0-309",
+    "position": [2.6, 15.34, -11.94],
+    "size": [0.42, 0.42, 0.42],
+    "rotationY": 0,
+    "status": "screenshot-estimate",
+    "note": "按10:06纠正图移到同一红顶球磨车间沿蓝色通道另一端、靠大型圆筒的首层转角；不是原近端带门的墙角。仅调整入口锚点，具体边界和尺寸待确认，不改动原建筑或柜内模型。"
+  },
+  "rack": {
+    "id": "XC-QM-W01",
+    "name": "球磨车间壁挂1号柜",
+    "units": 12,
+    "sizeMetres": [0.7, 0.36, 0.65],
+    "position": [-0.25, 1.15, -0.54],
+    "mountType": "wall",
+    "opaqueDoor": true,
+    "status": "photo-estimate"
+  },
+  "devices": [
+    {
+      "id": "XC-QM-W01-SW01",
+      "name": "上层交换机",
+      "kind": "switch",
+      "u": 11,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "Huawei CloudEngine；型号及贴签业务待确认，照片面板可见24电口、4上联位和1管理/Console样式位",
+      "labelSource": "photo-provisional",
+      "portGroups": [
+        { "kind": "RJ45", "count": 24 },
+        { "kind": "SFP", "count": 4 },
+        { "kind": "management", "count": 1 }
+      ]
+    },
+    {
+      "id": "XC-QM-W01-SW02",
+      "name": "下层交换机",
+      "kind": "switch",
+      "u": 10,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "Huawei CloudEngine；型号、业务及端口实际编号待核实",
+      "labelSource": "photo-provisional",
+      "portGroups": [
+        { "kind": "RJ45", "count": 24 },
+        { "kind": "SFP", "count": 4 },
+        { "kind": "management", "count": 1 }
+      ]
+    },
+    {
+      "id": "XC-QM-W01-NET03",
+      "name": "中层黑色网络设备",
+      "kind": "compact-network",
+      "u": 6,
+      "heightU": 3,
+      "model": null,
+      "modelNote": "按照片倾斜放置的黑色小设备建模；设备身份及接口数量不清，8个电口和1供电位仅为扩展占位",
+      "labelSource": "provisional",
+      "portGroups": [
+        { "kind": "RJ45", "count": 8 },
+        { "kind": "power", "count": 1 }
+      ]
+    },
+    {
+      "id": "XC-QM-W01-MC01",
+      "name": "中层银色转换组件",
+      "kind": "converter",
+      "u": 5,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "照片中托盘前侧的小型银色设备；功能、型号和接口待核实",
+      "labelSource": "provisional",
+      "portGroups": [
+        { "kind": "RJ45", "count": 1 },
+        { "kind": "optical", "count": 1 },
+        { "kind": "power", "count": 1 }
+      ]
+    },
+    {
+      "id": "XC-QM-W01-POWER01",
+      "name": "下部供电控制组件",
+      "kind": "power-control",
+      "u": 2,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "下部左侧供电/控制组件，身份、额定值与回路待核实；4个接线预留位不代表实际回路数量",
+      "labelSource": "provisional",
+      "portGroups": [{ "kind": "power", "count": 4 }]
+    },
+    {
+      "id": "XC-QM-W01-PDU01",
+      "name": "底部白色排插",
+      "kind": "power-strip",
+      "u": 1,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "白色横置排插暂留6个插座；插头只表示照片外观，不建立供电连接",
+      "labelSource": "provisional",
+      "portGroups": [{ "kind": "power", "count": 6 }]
+    },
+    {
+      "id": "XC-QM-W01-ADAPTER01",
+      "name": "底部电源适配器01",
+      "kind": "adapter",
+      "u": 1,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "黑色电源模块占位，具体供电对象与参数待确认",
+      "labelSource": "provisional",
+      "portGroups": [{ "kind": "power", "count": 2 }]
+    },
+    {
+      "id": "XC-QM-W01-ADAPTER02",
+      "name": "底部电源适配器02",
+      "kind": "adapter",
+      "u": 1,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "第二个电源模块外观占位，数量和身份待核实",
+      "labelSource": "provisional",
+      "portGroups": [{ "kind": "power", "count": 2 }]
+    }
+  ],
+  "portPolicy": {
+    "status": "reserved-unverified",
+    "note": "接口为可交互预留位，非现场端口编号或确认容量。未提供真实IP、纤芯、网络归属和对端前，不生成实际链路。装饰线缆不参与拓扑。",
+    "defaults": {
+      "physicalLabel": null,
+      "ip": null,
+      "peerPortId": null,
+      "linkId": null,
+      "network": null,
+      "system": null,
+      "fiberCore": null
+    }
+  },
+  "deviceRecords": {},
+  "portRecords": {},
+  "links": []
+}

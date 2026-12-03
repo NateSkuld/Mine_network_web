@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "xuanchang-pressure-workshop",
+  "areaId": "xuanchang",
+  "areaName": "选厂",
+  "locationLabel": "选厂 / 加压车间",
+  "name": "加压车间机柜",
+  "modelUrl": "/models/xuanchang-pressure-workshop.glb",
+  "sourcePhotos": ["IMG_7040.jpeg", "IMG_7039.jpeg"],
+  "dimensionsStatus": "photo-estimate",
+  "roomSizeMetres": [2.6, 2.4, 2.8],
+  "layoutNote": "车间角落 · 单机柜 · 金属架高支座\n27U、尺寸和接口数量均按照片暂拟",
+  "description": "按照片重建车间角落，不是独立封闭机房。一台黑色玻璃门机柜放在金属支架上，上部银色交换机、中部托盘，下部转换组件、光纤终端盒及侧面供电组件可独立选择。黄色光纤和绿色线缆仅为外观示意，不代表真实连接；型号、U位、容量及全部网络资料待逐台核实。",
+  "views": {
+    "overview": { "position": [2.5, 2.15, 4.8], "target": [0.05, 1.2, -0.35] }
+  },
+  "exterior": {
+    "anchorId": "xuanchang-pressure-workshop-anchor-v1",
+    "buildingId": "xuanchang-level0-201",
+    "position": [-3.8, 14.22, -21.81],
+    "size": [0.62, 0.6, 0.65],
+    "rotationY": 0.174533,
+    "status": "screenshot-estimate",
+    "note": "按09:12圈选图定位：圆形水池旁蓝顶长楼，靠水池端首层、临树一侧的墙角。全息体仅表示机柜所在角落，边界暂拟，不改变原建筑。"
+  },
+  "rack": {
+    "id": "XC-JY-R01",
+    "name": "加压车间1号机柜",
+    "units": 27,
+    "sizeMetres": [0.6, 0.6, 1.42],
+    "position": [-0.42, 0.42, -0.58],
+    "standHeightMetres": 0.42,
+    "status": "photo-estimate"
+  },
+  "devices": [
+    {
+      "id": "XC-JY-R01-SW01",
+      "name": "上部交换机",
+      "kind": "switch",
+      "u": 18,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "Huawei CloudEngine，具体型号及业务待核实；照片可见24个电口、4个上联位及1个管理/Console样式接口",
+      "labelSource": "photo-provisional",
+      "portGroups": [
+        { "kind": "RJ45", "count": 24 },
+        { "kind": "SFP", "count": 4 },
+        { "kind": "management", "count": 1 }
+      ]
+    },
+    {
+      "id": "XC-JY-R01-MC01",
+      "name": "左下转换组件",
+      "kind": "converter",
+      "u": 10,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "照片左下银灰色小设备，光电转换功能及接口类型待确认",
+      "labelSource": "provisional",
+      "portGroups": [
+        { "kind": "RJ45", "count": 1 },
+        { "kind": "optical", "count": 1 }
+      ]
+    },
+    {
+      "id": "XC-JY-R01-MC02",
+      "name": "右下转换组件",
+      "kind": "converter",
+      "u": 7,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "照片右下黑色通风壳小设备，功能、数量及型号待核实",
+      "labelSource": "provisional",
+      "portGroups": [
+        { "kind": "RJ45", "count": 1 },
+        { "kind": "optical", "count": 1 }
+      ]
+    },
+    {
+      "id": "XC-JY-R01-ODF01",
+      "name": "左下光纤终端盒",
+      "kind": "patch-panel",
+      "u": 5,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "蓝色适配器按照片预留4位；非现场纤芯编号或容量确认",
+      "labelSource": "provisional",
+      "portGroups": [{ "kind": "optical", "count": 4 }]
+    },
+    {
+      "id": "XC-JY-R01-PDU01",
+      "name": "左侧竖装PDU",
+      "kind": "power",
+      "u": null,
+      "heightU": null,
+      "model": null,
+      "modelNote": "侧装供电排插，暂留6个插座；额定参数、实际数量及回路待核实",
+      "labelSource": "provisional",
+      "portGroups": [{ "kind": "power", "count": 6 }]
+    },
+    {
+      "id": "XC-JY-R01-POWER01",
+      "name": "右下电源组件",
+      "kind": "power",
+      "u": 5,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "白色插座/电源组件，具体功能及连接待确认",
+      "labelSource": "provisional",
+      "portGroups": [{ "kind": "power", "count": 2 }]
+    }
+  ],
+  "portPolicy": {
+    "status": "reserved-unverified",
+    "note": "这些是可交互的接口预留位，照片不能确认实际编号、用途和对端。暂不生成真实链路或IP；装饰线缆不参与拓扑。",
+    "defaults": {
+      "physicalLabel": null,
+      "ip": null,
+      "peerPortId": null,
+      "linkId": null,
+      "network": null,
+      "system": null,
+      "fiberCore": null
+    }
+  },
+  "deviceRecords": {},
+  "portRecords": {},
+  "links": []
+}

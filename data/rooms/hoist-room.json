@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "xuanchang-hoist-room",
+  "areaId": "xuanchang",
+  "areaName": "选厂",
+  "locationLabel": "选厂 / 提升机房",
+  "name": "提升机房",
+  "modelUrl": "/models/xuanchang-hoist-room.glb",
+  "sourcePhotos": ["IMG_7107.jpeg", "IMG_7106.jpeg", "IMG_7105.jpeg"],
+  "dimensionsStatus": "photo-estimate",
+  "installationStatus": "empty-confirmed-by-user",
+  "roomSizeMetres": [6.8, 3.4, 3.2],
+  "layoutNote": "门旁黑色空机柜 · 右侧为电控柜外观\n27U与尺寸暂拟；柜内尚未安装设备",
+  "description": "按照片还原提升机房门旁的一台黑色玻璃门空机柜，保留青色门边、四条安装导轨、中层托盘和落地底座。用户确认尚未安装设备，因此不放置交换机、PDU或虚构端口。右侧成排电控柜、灰色波纹墙、窗户、空调及地面黄线仅作环境外观参考，仪表不是实时数据。房间边界、尺寸与机柜U数待实测。",
+  "emptyStateNote": "空柜 · 尚未安装设备。已预留安装空间和数据接入结构；待提供设备资料后，再逐台建立设备与端口。当前没有网络端口、IP或链路。",
+  "views": {
+    "overview": {
+      "position": [-1.0, 2.25, 5.8],
+      "target": [-0.35, 1.25, -0.55]
+    }
+  },
+  "exterior": {
+    "anchorId": "xuanchang-hoist-room-anchor-v1",
+    "buildingId": "xuanchang-level0-116",
+    "position": [5.32, 17.21, -7.43],
+    "size": [0.78, 0.58, 1.15],
+    "rotationY": 0,
+    "status": "screenshot-estimate",
+    "note": "按11:41截图圈选定位：井架附近蓝顶建筑前部的白色平顶小房，正面一门一窗；不是后方蓝顶主房或左侧长排房。全息体边界暂拟，不改动原建筑。"
+  },
+  "rack": {
+    "id": "XC-TS-R01",
+    "name": "提升机房1号机柜",
+    "units": 27,
+    "sizeMetres": [0.6, 0.6, 1.42],
+    "position": [-2.08, 0.04, -0.68],
+    "mountType": "floor",
+    "defaultDoorOpen": false,
+    "status": "empty-confirmed-by-user",
+    "mountingSpace": {
+      "status": "photo-estimate",
+      "unitPitchMetres": 0.04445,
+      "firstUnitCenterMetres": 0.122225,
+      "usableWidthMetres": 0.445,
+      "usableDepthMetres": 0.49,
+      "shelfAtUnit": 13,
+      "note": "27个U位坐标仅为后续安装定位，不代表已安装设备或接口；中层托盘约在U13，实际U数、深度和可用跨度待核实。"
+    }
+  },
+  "devices": [],
+  "portPolicy": {
+    "status": "awaiting-equipment",
+    "note": "尚未安装设备，不生成任何接口占位。待设备型号、安装位置和端口配置确定后再创建独立设备与接口；U位定位点不是网络端口。",
+    "defaults": {
+      "physicalLabel": null,
+      "ip": null,
+      "peerPortId": null,
+      "linkId": null,
+      "network": null,
+      "system": null,
+      "fiberCore": null
+    }
+  },
+  "deviceRecords": {},
+  "portRecords": {},
+  "links": []
+}

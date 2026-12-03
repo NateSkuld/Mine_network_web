@@ -1,0 +1,1064 @@
+{
+  "schemaVersion": 2,
+  "id": "xuanchang-dispatch-room-1",
+  "areaId": "xuanchang",
+  "areaName": "选厂",
+  "name": "调度室机房1",
+  "locationLabel": "选厂 / 调度室机房1",
+  "modelUrl": "/models/xuanchang-dispatch-room-1.glb",
+  "sourcePhotos": [
+    "2.jpeg",
+    "IMG_7082.jpeg",
+    "IMG_7083.jpeg",
+    "IMG_7084.jpeg",
+    "IMG_7085.jpeg",
+    "IMG_7086.jpeg",
+    "IMG_7087.jpeg",
+    "IMG_7088.jpeg",
+    "IMG_7089.jpeg",
+    "IMG_7090.jpeg",
+    "IMG_7092.jpeg",
+    "IMG_7093.jpeg",
+    "IMG_7094.jpeg",
+    "IMG_7095.jpeg",
+    "IMG_7096.jpeg",
+    "IMG_7109.jpeg"
+  ],
+  "dimensionsStatus": "photo-estimate",
+  "interfaceCutaway": true,
+  "roomSizeMetres": [3.2, 6, 3.2],
+  "layoutNote": "两台落地柜 · 一台壁挂柜\n调度室、调度室机房2已分别建模",
+  "layoutButtonLabel": "调度室整体分区",
+  "description": "依据机房1现场照片建模：入口左侧为通信柜及上方白色壁挂柜，后侧为综合网络柜，保留窗下辅助柜和检修通道。正反面照片按同一机柜处理。设备按可见外观分件，尺寸、U位及部分器件数量为估算；指示灯、跳线为照片示意。整体布局按88.png分区，右前为调度室、右后为调度室机房2，两处均已单独建模，可返回选厂后进入。",
+  "rackTabOrder": "authored",
+  "views": {
+    "overview": {
+      "position": [4.8, 3.8, 5.4],
+      "target": [-0.55, 1.4, -0.1]
+    },
+    "entrance": {
+      "position": [0.85, 1.75, 2.8],
+      "target": [-0.9, 1.5, -0.45]
+    },
+    "layout": {
+      "position": [12.5, 16, 15.5],
+      "target": [4.6, 0, 0]
+    }
+  },
+  "exterior": {
+    "anchorId": "xuanchang-dispatch-room-1-anchor-v1",
+    "buildingId": "xuanchang-level0-338",
+    "position": [8.48, 17.12204, -3.398],
+    "size": [0.24, 0.4, 0.67],
+    "status": "screenshot-estimate",
+    "note": "按88.png，蓝色罐体旁两排平顶房中靠道路的短排（对象组032）；机房1在该排中段窄条，右侧依次预留调度室和机房2。分区按截图比例暂拟。"
+  },
+  "racks": [
+    {
+      "id": "XC-DD1-R01",
+      "name": "通信机柜",
+      "tabLabel": "通信柜",
+      "number": 1,
+      "units": 42,
+      "sizeMetres": [0.68, 0.85, 2.12],
+      "position": [-1.05, 0.03, 0.65],
+      "rotationY": 1.5707963267948966,
+      "defaultDoorOpen": true,
+      "status": "photo-estimate",
+      "style": "telecom"
+    },
+    {
+      "id": "XC-DD1-R02",
+      "name": "综合网络机柜",
+      "tabLabel": "网络柜",
+      "number": 2,
+      "units": 42,
+      "sizeMetres": [0.68, 0.85, 2.12],
+      "position": [-1.05, 0.03, -0.7],
+      "rotationY": 1.5707963267948966,
+      "defaultDoorOpen": true,
+      "status": "photo-estimate",
+      "style": "network"
+    },
+    {
+      "id": "XC-DD1-W01",
+      "name": "白色壁挂柜",
+      "tabLabel": "壁挂柜",
+      "number": 3,
+      "units": 9,
+      "sizeMetres": [0.68, 0.45, 0.55],
+      "position": [-1.28, 2.23, 0.65],
+      "rotationY": 1.5707963267948966,
+      "defaultDoorOpen": false,
+      "status": "photo-estimate",
+      "style": "wall",
+      "mountType": "wall"
+    }
+  ],
+  "reservedSpaces": [
+    {
+      "id": "xuanchang-dispatch-room",
+      "name": "调度室",
+      "status": "modeled-separate",
+      "modelUrl": "/models/xuanchang-dispatch-room.glb",
+      "position": [6.6, 0, 1.1],
+      "sizeMetres": [10, 3.8, 3.2],
+      "exterior": {
+        "position": [7.99, 17.12204, -3.52],
+        "size": [0.72, 0.4, 0.38]
+      },
+      "note": "总布局图右前区域；整体布局显示空间索引，完整室内模型通过独立入口进入。"
+    },
+    {
+      "id": "xuanchang-dispatch-room-2",
+      "name": "调度室机房2",
+      "status": "modeled-separate",
+      "modelUrl": "/models/xuanchang-dispatch-room-2.glb",
+      "position": [6.6, 0, -1.9],
+      "sizeMetres": [10, 2.2, 3.2],
+      "exterior": {
+        "position": [7.99, 17.12204, -3.21],
+        "size": [0.72, 0.4, 0.22]
+      },
+      "note": "总布局图右后区域；整体布局显示空间索引，完整室内模型通过独立入口进入。"
+    }
+  ],
+  "devices": [
+    {
+      "id": "XC-DD1-R01-CH01",
+      "rackId": "XC-DD1-R01",
+      "name": "模块化通信机框",
+      "kind": "telecom-chassis",
+      "u": 32,
+      "heightU": 11,
+      "model": null,
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.12, 1.7],
+        "size": [0.52, 0.48, 0.48],
+        "material": "black"
+      },
+      "portGroups": [
+        {
+          "kind": "module",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R01-PS01",
+      "rackId": "XC-DD1-R01",
+      "name": "申瓯通信机架电源",
+      "kind": "rack-power",
+      "u": 27,
+      "heightU": 4,
+      "model": "SOC-P4820/1000",
+      "modelNote": "型号据照片读取；显示屏为静态外观。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.1, 1.33],
+        "size": [0.52, 0.5, 0.17],
+        "material": "black"
+      },
+      "portGroups": [
+        {
+          "kind": "power",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R01-TB01",
+      "rackId": "XC-DD1-R01",
+      "name": "电话配线端子架1",
+      "kind": "terminal-frame",
+      "u": 22,
+      "heightU": 5,
+      "model": null,
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-0.145, -0.08, 1.07],
+        "size": [0.25, 0.35, 0.18],
+        "material": "silver"
+      },
+      "portGroups": [
+        {
+          "kind": "module",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R01-TB02",
+      "rackId": "XC-DD1-R01",
+      "name": "电话配线端子架2",
+      "kind": "terminal-frame",
+      "u": 22,
+      "heightU": 5,
+      "model": null,
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.145, -0.08, 1.07],
+        "size": [0.25, 0.35, 0.18],
+        "material": "silver"
+      },
+      "portGroups": [
+        {
+          "kind": "module",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-CB01",
+      "rackId": "XC-DD1-R02",
+      "name": "上部断路器组件",
+      "kind": "breaker",
+      "u": 38,
+      "heightU": 3,
+      "model": null,
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-0.226, 0.03, 1.89],
+        "size": [0.055, 0.07, 0.11],
+        "material": "white"
+      },
+      "portGroups": [
+        {
+          "kind": "power",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-PS01",
+      "rackId": "XC-DD1-R02",
+      "name": "导轨电源 1",
+      "kind": "din-power",
+      "u": 37,
+      "heightU": 5,
+      "model": "MEAN WELL EDR-75-24",
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-0.143, 0.04, 1.88],
+        "size": [0.05, 0.1, 0.205],
+        "material": "teal"
+      },
+      "portGroups": [
+        {
+          "kind": "power",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-SW01",
+      "rackId": "XC-DD1-R02",
+      "name": "MOXA 工业交换机 1",
+      "kind": "industrial-switch",
+      "u": 36,
+      "heightU": 6,
+      "model": "MOXA EDS-G509",
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.035, 0.03, 1.87],
+        "size": [0.135, 0.13, 0.245],
+        "material": "teal"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 5
+        },
+        {
+          "kind": "optical",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-PS02",
+      "rackId": "XC-DD1-R02",
+      "name": "导轨电源 2",
+      "kind": "din-power",
+      "u": 37,
+      "heightU": 5,
+      "model": "MEAN WELL EDR-75-24",
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-0.08399999999999999, 0.04, 1.88],
+        "size": [0.05, 0.1, 0.205],
+        "material": "teal"
+      },
+      "portGroups": [
+        {
+          "kind": "power",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-SW02",
+      "rackId": "XC-DD1-R02",
+      "name": "MOXA 工业交换机 2",
+      "kind": "industrial-switch",
+      "u": 36,
+      "heightU": 6,
+      "model": "MOXA EDS-G509",
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.19, 0.03, 1.87],
+        "size": [0.135, 0.13, 0.245],
+        "material": "teal"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 5
+        },
+        {
+          "kind": "optical",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-MC01",
+      "rackId": "XC-DD1-R02",
+      "name": "上层光电转换器 1",
+      "kind": "media-converter",
+      "u": 29,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-0.2, -0.14, 1.463],
+        "size": [0.14, 0.125, 0.045],
+        "material": "silver"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 1
+        },
+        {
+          "kind": "optical",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-MC02",
+      "rackId": "XC-DD1-R02",
+      "name": "上层光电转换器 2",
+      "kind": "media-converter",
+      "u": 29,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.14, 1.463],
+        "size": [0.14, 0.125, 0.045],
+        "material": "silver"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 1
+        },
+        {
+          "kind": "optical",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-MC03",
+      "rackId": "XC-DD1-R02",
+      "name": "上层光电转换器 3",
+      "kind": "media-converter",
+      "u": 29,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.2, -0.14, 1.463],
+        "size": [0.14, 0.125, 0.045],
+        "material": "silver"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 1
+        },
+        {
+          "kind": "optical",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-MC04",
+      "rackId": "XC-DD1-R02",
+      "name": "上层光电转换器 4",
+      "kind": "media-converter",
+      "u": 29,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-0.2, 0.03, 1.463],
+        "size": [0.14, 0.125, 0.045],
+        "material": "silver"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 1
+        },
+        {
+          "kind": "optical",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-MC05",
+      "rackId": "XC-DD1-R02",
+      "name": "上层光电转换器 5",
+      "kind": "media-converter",
+      "u": 29,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, 0.03, 1.463],
+        "size": [0.14, 0.125, 0.045],
+        "material": "silver"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 1
+        },
+        {
+          "kind": "optical",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-MC06",
+      "rackId": "XC-DD1-R02",
+      "name": "上层光电转换器 6",
+      "kind": "media-converter",
+      "u": 29,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.2, 0.03, 1.463],
+        "size": [0.14, 0.125, 0.045],
+        "material": "silver"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 1
+        },
+        {
+          "kind": "optical",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-FW01",
+      "rackId": "XC-DD1-R02",
+      "name": "防火墙（照片标签）",
+      "kind": "firewall",
+      "u": 28,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "照片标签为防火墙；接口数为扩展占位。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.095, 1.412],
+        "size": [0.52, 0.48, 0.043],
+        "material": "black"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-CORE01",
+      "rackId": "XC-DD1-R02",
+      "name": "核心交换机（照片标签）",
+      "kind": "switch",
+      "u": 26,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.095, 1.342],
+        "size": [0.52, 0.48, 0.058],
+        "material": "silver"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 24
+        },
+        {
+          "kind": "SFP",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-COMM01",
+      "rackId": "XC-DD1-R02",
+      "name": "指示灯面板通信设备",
+      "kind": "indicator-device",
+      "u": 24,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "上方黑色通信设备身份待核实，照片指示灯不表示实时状态。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.08, 1.2],
+        "size": [0.49, 0.41, 0.043],
+        "material": "black"
+      },
+      "portGroups": [
+        {
+          "kind": "management",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-SERVER01",
+      "rackId": "XC-DD1-R02",
+      "name": "融合对讲服务器",
+      "kind": "intercom-server",
+      "u": 23,
+      "heightU": 1,
+      "model": "SHH-KT425",
+      "modelNote": "照片铭牌可辨识型号；未将铭牌默认地址当作现场IP。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.08, 1.151],
+        "size": [0.49, 0.41, 0.043],
+        "material": "blue"
+      },
+      "portGroups": [
+        {
+          "kind": "management",
+          "count": 1
+        },
+        {
+          "kind": "USB",
+          "count": 2
+        },
+        {
+          "kind": "WAN",
+          "count": 2
+        },
+        {
+          "kind": "LAN",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-NVR01",
+      "rackId": "XC-DD1-R02",
+      "name": "中层黑色录像设备",
+      "kind": "recorder",
+      "u": 20,
+      "heightU": 3,
+      "model": null,
+      "modelNote": "外观据IMG_7092，具体型号待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.02, 1],
+        "size": [0.47, 0.4, 0.1],
+        "material": "black"
+      },
+      "portGroups": [
+        {
+          "kind": "USB",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-NVR02",
+      "rackId": "XC-DD1-R02",
+      "name": "下层黑色录像设备",
+      "kind": "recorder",
+      "u": 18,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.02, 0.866],
+        "size": [0.47, 0.4, 0.055],
+        "material": "black"
+      },
+      "portGroups": [
+        {
+          "kind": "USB",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-MC07",
+      "rackId": "XC-DD1-R02",
+      "name": "下层光电转换器 1",
+      "kind": "media-converter",
+      "u": 14,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "按下部托盘可见小盒暂拟，遮挡后的数量及身份待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-0.195, -0.19, 0.7],
+        "size": [0.113, 0.14, 0.043],
+        "material": "silver"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 1
+        },
+        {
+          "kind": "optical",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-MC08",
+      "rackId": "XC-DD1-R02",
+      "name": "下层光电转换器 2",
+      "kind": "media-converter",
+      "u": 14,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "按下部托盘可见小盒暂拟，遮挡后的数量及身份待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-0.065, -0.19, 0.7],
+        "size": [0.113, 0.14, 0.043],
+        "material": "black"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 1
+        },
+        {
+          "kind": "optical",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-MC09",
+      "rackId": "XC-DD1-R02",
+      "name": "下层光电转换器 3",
+      "kind": "media-converter",
+      "u": 14,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "按下部托盘可见小盒暂拟，遮挡后的数量及身份待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.065, -0.19, 0.7],
+        "size": [0.113, 0.14, 0.043],
+        "material": "silver"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 1
+        },
+        {
+          "kind": "optical",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-MC10",
+      "rackId": "XC-DD1-R02",
+      "name": "下层光电转换器 4",
+      "kind": "media-converter",
+      "u": 14,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "按下部托盘可见小盒暂拟，遮挡后的数量及身份待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.195, -0.19, 0.7],
+        "size": [0.113, 0.14, 0.043],
+        "material": "black"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 1
+        },
+        {
+          "kind": "optical",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-MC11",
+      "rackId": "XC-DD1-R02",
+      "name": "下层光电转换器 5",
+      "kind": "media-converter",
+      "u": 14,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "按下部托盘可见小盒暂拟，遮挡后的数量及身份待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-0.195, 0.010000000000000009, 0.7],
+        "size": [0.113, 0.14, 0.043],
+        "material": "silver"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 1
+        },
+        {
+          "kind": "optical",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-MC12",
+      "rackId": "XC-DD1-R02",
+      "name": "下层光电转换器 6",
+      "kind": "media-converter",
+      "u": 14,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "按下部托盘可见小盒暂拟，遮挡后的数量及身份待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-0.065, 0.010000000000000009, 0.7],
+        "size": [0.113, 0.14, 0.043],
+        "material": "black"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 1
+        },
+        {
+          "kind": "optical",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-MC13",
+      "rackId": "XC-DD1-R02",
+      "name": "下层光电转换器 7",
+      "kind": "media-converter",
+      "u": 14,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "按下部托盘可见小盒暂拟，遮挡后的数量及身份待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.065, 0.010000000000000009, 0.7],
+        "size": [0.113, 0.14, 0.043],
+        "material": "silver"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 1
+        },
+        {
+          "kind": "optical",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-MC14",
+      "rackId": "XC-DD1-R02",
+      "name": "下层光电转换器 8",
+      "kind": "media-converter",
+      "u": 14,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "按下部托盘可见小盒暂拟，遮挡后的数量及身份待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.195, 0.010000000000000009, 0.7],
+        "size": [0.113, 0.14, 0.043],
+        "material": "black"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 1
+        },
+        {
+          "kind": "optical",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-UPS01",
+      "rackId": "XC-DD1-R02",
+      "name": "INVT 机架式电源",
+      "kind": "ups",
+      "u": 11,
+      "heightU": 3,
+      "model": "INVT（具体型号待核实）",
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.025, 0.595],
+        "size": [0.52, 0.55, 0.095],
+        "material": "black"
+      },
+      "portGroups": [
+        {
+          "kind": "power",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-ODF01",
+      "rackId": "XC-DD1-R02",
+      "name": "光纤配线层 1",
+      "kind": "fiber-panel",
+      "u": 9,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "按照片绿色配线模块分层暂拟，光芯对应尚未录入。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.1, 0.455],
+        "size": [0.49, 0.36, 0.038],
+        "material": "teal"
+      },
+      "portGroups": [
+        {
+          "kind": "optical",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-ODF02",
+      "rackId": "XC-DD1-R02",
+      "name": "光纤配线层 2",
+      "kind": "fiber-panel",
+      "u": 8,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "按照片绿色配线模块分层暂拟，光芯对应尚未录入。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.1, 0.406],
+        "size": [0.49, 0.36, 0.038],
+        "material": "teal"
+      },
+      "portGroups": [
+        {
+          "kind": "optical",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-ODF03",
+      "rackId": "XC-DD1-R02",
+      "name": "光纤配线层 3",
+      "kind": "fiber-panel",
+      "u": 7,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "按照片绿色配线模块分层暂拟，光芯对应尚未录入。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.1, 0.357],
+        "size": [0.49, 0.36, 0.038],
+        "material": "teal"
+      },
+      "portGroups": [
+        {
+          "kind": "optical",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-ODF04",
+      "rackId": "XC-DD1-R02",
+      "name": "光纤配线层 4",
+      "kind": "fiber-panel",
+      "u": 6,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "按照片绿色配线模块分层暂拟，光芯对应尚未录入。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.1, 0.308],
+        "size": [0.49, 0.36, 0.038],
+        "material": "teal"
+      },
+      "portGroups": [
+        {
+          "kind": "optical",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-R02-ODF05",
+      "rackId": "XC-DD1-R02",
+      "name": "光纤配线层 5",
+      "kind": "fiber-panel",
+      "u": 5,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "按照片绿色配线模块分层暂拟，光芯对应尚未录入。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.1, 0.259],
+        "size": [0.49, 0.36, 0.038],
+        "material": "teal"
+      },
+      "portGroups": [
+        {
+          "kind": "optical",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-W01-SW01",
+      "rackId": "XC-DD1-W01",
+      "name": "H3C 壁挂柜交换机",
+      "kind": "switch",
+      "u": 6,
+      "heightU": 2,
+      "model": "H3C（具体型号待核实）",
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.06, 0.35],
+        "size": [0.52, 0.28, 0.048],
+        "material": "silver"
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 24
+        },
+        {
+          "kind": "SFP",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-W01-BX01",
+      "rackId": "XC-DD1-W01",
+      "name": "壁挂柜下部光纤盒",
+      "kind": "fiber-box",
+      "u": 2,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-0.11, 0.03, 0.115],
+        "size": [0.23, 0.19, 0.044],
+        "material": "black"
+      },
+      "portGroups": [
+        {
+          "kind": "optical",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "XC-DD1-W01-PDU01",
+      "rackId": "XC-DD1-W01",
+      "name": "壁挂柜排插",
+      "kind": "pdu",
+      "u": 2,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "按照片外观建模，尺寸、U位和接口对应待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.185, 0.02, 0.108],
+        "size": [0.1, 0.2, 0.042],
+        "material": "white"
+      },
+      "portGroups": [
+        {
+          "kind": "power",
+          "count": 3
+        }
+      ]
+    }
+  ],
+  "portPolicy": {
+    "status": "reserved-unverified",
+    "note": "接口按照片可见类别建立交互预留位。型号仅记录可辨识铭牌，实际端口编号、用途、容量和链路待核实；未录入实时IP或真实连线。",
+    "defaults": {
+      "physicalLabel": null,
+      "ip": null,
+      "peerPortId": null,
+      "linkId": null,
+      "network": null,
+      "system": null,
+      "fiberCore": null
+    }
+  },
+  "deviceRecords": {},
+  "portRecords": {},
+  "links": []
+}

@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": "xuanchang-canteen-warehouse",
+  "areaId": "xuanchang",
+  "areaName": "选厂",
+  "locationLabel": "选厂 / 食堂仓库",
+  "name": "食堂仓库机房",
+  "modelUrl": "/models/xuanchang-canteen-room.glb",
+  "sourcePhotos": [
+    "IMG_7071.HEIC",
+    "IMG_7072.HEIC",
+    "IMG_7073.HEIC",
+    "IMG_7074.HEIC",
+    "IMG_7075.HEIC"
+  ],
+  "dimensionsStatus": "photo-estimate",
+  "roomSizeMetres": [3.6, 3.4, 2.9],
+  "exterior": {
+    "anchorId": "xuanchang-canteen-warehouse-anchor-v2",
+    "buildingId": "xuanchang-level0-390",
+    "position": [7.65, 15.61, -17.355],
+    "size": [0.49, 0.4, 0.8],
+    "status": "screenshot-estimate",
+    "note": "按16:36圈选图定位：前方两排平顶房中，靠红顶厂房的一排右端门口。房间内部边界仍为估算；不移动原建筑。"
+  },
+  "rack": {
+    "id": "XC-STCK-R01",
+    "name": "1号机柜",
+    "units": 42,
+    "sizeMetres": [0.6, 0.8, 2.1],
+    "status": "photo-estimate"
+  },
+  "devices": [
+    {
+      "id": "XC-STCK-R01-SW01",
+      "name": "食堂监控核心交换机",
+      "kind": "switch",
+      "u": 40,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "Huawei CloudEngine，具体型号待补充",
+      "labelSource": "photo",
+      "portGroups": [
+        { "kind": "RJ45", "count": 24 },
+        { "kind": "SFP", "count": 24 }
+      ]
+    },
+    {
+      "id": "XC-STCK-R01-SW02",
+      "name": "食堂监控接入交换机",
+      "kind": "switch",
+      "u": 38,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "Huawei CloudEngine，具体型号待补充",
+      "labelSource": "photo",
+      "portGroups": [
+        { "kind": "RJ45", "count": 24 },
+        { "kind": "SFP", "count": 4 }
+      ]
+    },
+    {
+      "id": "XC-STCK-R01-SW03",
+      "name": "上部交换机03",
+      "kind": "switch",
+      "u": 36,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "Huawei CloudEngine，业务与型号待补充",
+      "labelSource": "provisional",
+      "portGroups": [
+        { "kind": "RJ45", "count": 48 },
+        { "kind": "SFP", "count": 4 }
+      ]
+    },
+    {
+      "id": "XC-STCK-R01-SW04",
+      "name": "中部交换机04",
+      "kind": "switch",
+      "u": 26,
+      "heightU": 1,
+      "model": "Huawei S5720-56C-EI",
+      "modelNote": "型号据照片读取，业务与端口配置待核实",
+      "labelSource": "provisional",
+      "portGroups": [
+        { "kind": "RJ45", "count": 48 },
+        { "kind": "SFP", "count": 4 }
+      ]
+    },
+    {
+      "id": "XC-STCK-R01-MC01",
+      "name": "光电转换器01",
+      "kind": "converter",
+      "u": 14,
+      "heightU": 1,
+      "x": -0.14,
+      "model": null,
+      "labelSource": "provisional",
+      "portGroups": [
+        { "kind": "RJ45", "count": 1 },
+        { "kind": "optical", "count": 1 }
+      ]
+    },
+    {
+      "id": "XC-STCK-R01-MC02",
+      "name": "光电转换器02",
+      "kind": "converter",
+      "u": 14,
+      "heightU": 1,
+      "x": 0.14,
+      "model": null,
+      "labelSource": "provisional",
+      "portGroups": [
+        { "kind": "RJ45", "count": 1 },
+        { "kind": "optical", "count": 1 }
+      ]
+    },
+    {
+      "id": "XC-STCK-R01-CHASSIS01",
+      "name": "netLINK 收发器机框",
+      "kind": "chassis",
+      "u": 11,
+      "heightU": 3,
+      "model": null,
+      "labelSource": "photo",
+      "portGroups": [{ "kind": "module", "count": 14 }]
+    },
+    {
+      "id": "XC-STCK-R01-ODF01",
+      "name": "光纤配线盘01",
+      "kind": "patch-panel",
+      "u": 10,
+      "heightU": 1,
+      "model": null,
+      "labelSource": "provisional",
+      "portGroups": [{ "kind": "optical", "count": 24 }]
+    },
+    {
+      "id": "XC-STCK-R01-ODF02",
+      "name": "光纤配线盘02",
+      "kind": "patch-panel",
+      "u": 9,
+      "heightU": 1,
+      "model": null,
+      "labelSource": "provisional",
+      "portGroups": [{ "kind": "optical", "count": 24 }]
+    },
+    {
+      "id": "XC-STCK-R01-PDU01",
+      "name": "机柜侧面供电组件",
+      "kind": "power",
+      "u": 21,
+      "heightU": 4,
+      "x": -0.23,
+      "model": null,
+      "labelSource": "provisional",
+      "portGroups": [{ "kind": "power", "count": 4 }]
+    }
+  ],
+  "portPolicy": {
+    "status": "reserved-unverified",
+    "note": "数量、布局按照片暂拟，仅为可交互预留位，不代表现场端口编号或实际容量；后续逐台确认。",
+    "defaults": {
+      "physicalLabel": null,
+      "ip": null,
+      "peerPortId": null,
+      "linkId": null,
+      "network": null,
+      "system": null,
+      "fiberCore": null
+    }
+  },
+  "portRecords": {},
+  "links": []
+}

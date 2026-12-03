@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 2,
+  "areaId": "xuanchang",
+  "areaName": "选厂",
+  "dimensionsStatus": "photo-estimate",
+  "interfaceCutaway": true,
+  "rackTabOrder": "authored",
+  "portPolicy": {
+    "status": "reserved-unverified",
+    "note": "按照片外观建模；接口仅为交互预留位，数量、现场编号、用途和链路待核实。不表示实时状态。",
+    "defaults": {
+      "physicalLabel": null,
+      "ip": null,
+      "peerPortId": null,
+      "linkId": null,
+      "network": null,
+      "system": null,
+      "fiberCore": null
+    }
+  },
+  "deviceRecords": {},
+  "portRecords": {},
+  "links": [],
+  "id": "xuanchang-dispatch-room",
+  "name": "调度室",
+  "locationLabel": "选厂 / 调度室",
+  "modelUrl": "/models/xuanchang-dispatch-room.glb",
+  "sourcePhotos": [
+    "IMG_7100.jpeg",
+    "IMG_7101.jpeg",
+    "IMG_7102.jpeg",
+    "IMG_7103.jpeg",
+    "IMG_7104.jpeg",
+    "IMG_7108.jpeg"
+  ],
+  "roomSizeMetres": [10, 3.8, 3.2],
+  "assetLabel": "设备分区",
+  "frontViewLabel": "分区正面",
+  "layoutNote": "值守区：左侧拼接屏 · 右侧同向五席控制柜（中间电话） · 上方横向五席\n长排操作台保持不变，显示内容为静态示意",
+  "description": "按照片建立长排操作台及下柜、主显示大屏、相邻值守区、通信终端、主机与座椅。值守区按用户平面示意采用L形布局：监控拼接屏位于左侧，右侧竖向控制柜与屏幕平行，竖向五台电脑且中间保留电话，上方横向另外五台电脑。未拍清的台下柜内部保持空置。屏幕只显示建模示意，不接入实时视频。尺寸和精确位置为照片估算，待现场复核。",
+  "views": {
+    "overview": {
+      "position": [7.6, 8.2, 10.5],
+      "target": [0, 1, 0]
+    },
+    "entrance": {
+      "position": [4.55, 1.8, 1.6],
+      "target": [-0.6, 1.2, -0.55]
+    }
+  },
+  "exterior": {
+    "anchorId": "xuanchang-dispatch-room-anchor-v1",
+    "buildingId": "xuanchang-level0-338",
+    "position": [7.99, 17.12204, -3.52],
+    "size": [0.72, 0.4, 0.38],
+    "status": "screenshot-estimate",
+    "note": "按88.png总体布局，调度室在机房1右侧、机房2前方；与两机房同属组032短排平顶房。室内两片值守区依据照片暂拟，不改变厂区建筑。"
+  },
+  "racks": [
+    {
+      "id": "XC-DD-C01",
+      "name": "长排操作台",
+      "tabLabel": "操作台",
+      "kind": "console",
+      "sizeMetres": [6.1, 0.82, 1.38],
+      "position": [1.7, 0, 0.15],
+      "rotationY": 0,
+      "defaultDoorOpen": false,
+      "status": "photo-estimate",
+      "view": {
+        "position": [1.7, 2.3, 6.5],
+        "target": [1.7, 0.85, 0.15]
+      }
+    },
+    {
+      "id": "XC-DD-C02",
+      "name": "L形值守操作台（右侧5台＋上方5台）",
+      "tabLabel": "值守台",
+      "kind": "console",
+      "sizeMetres": [2.9, 3.52, 1.5],
+      "position": [-3.3, 0, 0],
+      "rotationY": 0,
+      "defaultDoorOpen": false,
+      "status": "photo-estimate",
+      "view": {
+        "position": [-2.0, 4.1, 5.0],
+        "target": [-3.5, 1.0, -0.1]
+      }
+    },
+    {
+      "id": "XC-DD-V01",
+      "name": "显示大屏区",
+      "tabLabel": "显示大屏",
+      "kind": "display-wall",
+      "sizeMetres": [9.5, 0.12, 2.7],
+      "position": [0, 0, 0],
+      "rotationY": 0,
+      "status": "photo-estimate",
+      "view": {
+        "position": [0, 2.4, 9.2],
+        "target": [0, 1.7, -1.75]
+      }
+    }
+  ],
+  "devices": [
+    {
+      "id": "XC-DD-C01-M01",
+      "rackId": "XC-DD-C01",
+      "name": "操作台显示器1",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按照片可见长排显示器建模，画面为静态示意；背部接口未拍清，不编造端口。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-2.59, 0.07, 1.08],
+        "size": [0.52, 0.08, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C01-M02",
+      "rackId": "XC-DD-C01",
+      "name": "操作台显示器2",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按照片可见长排显示器建模，画面为静态示意；背部接口未拍清，不编造端口。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-2.0149999999999997, 0.07, 1.08],
+        "size": [0.52, 0.08, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C01-M03",
+      "rackId": "XC-DD-C01",
+      "name": "操作台显示器3",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按照片可见长排显示器建模，画面为静态示意；背部接口未拍清，不编造端口。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-1.44, 0.07, 1.08],
+        "size": [0.52, 0.08, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C01-M04",
+      "rackId": "XC-DD-C01",
+      "name": "操作台显示器4",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按照片可见长排显示器建模，画面为静态示意；背部接口未拍清，不编造端口。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-0.865, 0.07, 1.08],
+        "size": [0.52, 0.08, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C01-M05",
+      "rackId": "XC-DD-C01",
+      "name": "操作台显示器5",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按照片可见长排显示器建模，画面为静态示意；背部接口未拍清，不编造端口。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-0.29000000000000004, 0.07, 1.08],
+        "size": [0.52, 0.08, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C01-M06",
+      "rackId": "XC-DD-C01",
+      "name": "操作台显示器6",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按照片可见长排显示器建模，画面为静态示意；背部接口未拍清，不编造端口。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.28500000000000014, 0.07, 1.08],
+        "size": [0.52, 0.08, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C01-M07",
+      "rackId": "XC-DD-C01",
+      "name": "操作台显示器7",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按照片可见长排显示器建模，画面为静态示意；背部接口未拍清，不编造端口。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.8599999999999999, 0.07, 1.08],
+        "size": [0.52, 0.08, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C01-M08",
+      "rackId": "XC-DD-C01",
+      "name": "操作台显示器8",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按照片可见长排显示器建模，画面为静态示意；背部接口未拍清，不编造端口。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [1.4349999999999996, 0.07, 1.08],
+        "size": [0.52, 0.08, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C01-M09",
+      "rackId": "XC-DD-C01",
+      "name": "操作台显示器9",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按照片可见长排显示器建模，画面为静态示意；背部接口未拍清，不编造端口。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [2.01, 0.07, 1.08],
+        "size": [0.52, 0.08, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C01-M10",
+      "rackId": "XC-DD-C01",
+      "name": "操作台显示器10",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按照片可见长排显示器建模，画面为静态示意；背部接口未拍清，不编造端口。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [2.585, 0.07, 1.08],
+        "size": [0.52, 0.08, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C02-M01",
+      "rackId": "XC-DD-C02",
+      "name": "右侧电脑1",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按值守区照片估算位置；屏幕为静态示意，系统归属待确认。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.88, -1.5, 1.08],
+        "rotationY": 1.5707963267948966,
+        "size": [0.48, 0.07, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C02-M02",
+      "rackId": "XC-DD-C02",
+      "name": "右侧电脑2",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按值守区照片估算位置；屏幕为静态示意，系统归属待确认。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.88, -0.94, 1.08],
+        "rotationY": 1.5707963267948966,
+        "size": [0.48, 0.07, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C02-M03",
+      "rackId": "XC-DD-C02",
+      "name": "右侧电脑3（电话后方）",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按值守区照片估算位置；屏幕为静态示意，系统归属待确认。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.88, -0.38, 1.08],
+        "rotationY": 1.5707963267948966,
+        "terminalAtKeyboard": true,
+        "size": [0.48, 0.07, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C02-M04",
+      "rackId": "XC-DD-C02",
+      "name": "右侧电脑4",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按值守区照片估算位置；屏幕为静态示意，系统归属待确认。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.88, 0.18, 1.08],
+        "rotationY": 1.5707963267948966,
+        "size": [0.48, 0.07, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C02-M05",
+      "rackId": "XC-DD-C02",
+      "name": "右侧电脑5",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按用户确认的侧向五席布局建模；画面为静态示意，接口未知。",
+      "labelSource": "user-confirmed-layout",
+      "geometry": {
+        "position": [0.88, 0.74, 1.08],
+        "rotationY": 1.5707963267948966,
+        "size": [0.48, 0.07, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C02-M06",
+      "rackId": "XC-DD-C02",
+      "name": "正面电脑1",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按用户确认的正面五席布局建模；画面为静态示意，接口未知。",
+      "labelSource": "user-confirmed-layout",
+      "geometry": {
+        "position": [-1.39, 1.65, 1.08],
+        "size": [0.4, 0.07, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C02-M07",
+      "rackId": "XC-DD-C02",
+      "name": "正面电脑2",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按用户确认的正面五席布局建模；画面为静态示意，接口未知。",
+      "labelSource": "user-confirmed-layout",
+      "geometry": {
+        "position": [-0.95, 1.65, 1.08],
+        "size": [0.4, 0.07, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C02-M08",
+      "rackId": "XC-DD-C02",
+      "name": "正面电脑3",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按用户确认的正面五席布局建模；画面为静态示意，接口未知。",
+      "labelSource": "user-confirmed-layout",
+      "geometry": {
+        "position": [-0.51, 1.65, 1.08],
+        "size": [0.4, 0.07, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C02-M09",
+      "rackId": "XC-DD-C02",
+      "name": "正面电脑4",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按用户确认的正面五席布局建模；画面为静态示意，接口未知。",
+      "labelSource": "user-confirmed-layout",
+      "geometry": {
+        "position": [-0.07, 1.65, 1.08],
+        "size": [0.4, 0.07, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C02-M10",
+      "rackId": "XC-DD-C02",
+      "name": "正面电脑5",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "按用户确认的正面五席布局建模；画面为静态示意，接口未知。",
+      "labelSource": "user-confirmed-layout",
+      "geometry": {
+        "position": [0.37, 1.65, 1.08],
+        "size": [0.4, 0.07, 0.33]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C02-T01",
+      "rackId": "XC-DD-C02",
+      "name": "调度通信终端",
+      "kind": "dispatch-terminal",
+      "model": null,
+      "modelNote": "按照片中双手柄桌面终端外观建模；型号、回路和连接未知。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [1.24, -0.38, 0.86],
+        "rotationY": 1.5707963267948966,
+        "size": [0.7, 0.26, 0.14]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C02-PC01",
+      "rackId": "XC-DD-C02",
+      "name": "台下主机1",
+      "kind": "tower",
+      "model": null,
+      "modelNote": "按照片可见机箱建模；背板和内部未展示，不建立接口或配置。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [1.05, -0.85, 0.3],
+        "rotationY": 1.5707963267948966,
+        "size": [0.19, 0.38, 0.43]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-C02-PC02",
+      "rackId": "XC-DD-C02",
+      "name": "台下主机2",
+      "kind": "tower",
+      "model": null,
+      "modelNote": "按照片可见机箱建模；背板和内部未展示，不建立接口或配置。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-0.1, 1.5, 0.3],
+        "size": [0.19, 0.38, 0.43]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-V01-D01",
+      "rackId": "XC-DD-V01",
+      "name": "主显示大屏",
+      "kind": "video-wall",
+      "model": null,
+      "modelNote": "主显示区域按照片外观建模，显示内容是静态建模示意。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [1.7, 1.77, 1.79],
+        "size": [6.1, 0.1, 1.86]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "XC-DD-V01-D02",
+      "rackId": "XC-DD-V01",
+      "name": "左墙监控拼接屏",
+      "kind": "video-mosaic",
+      "model": null,
+      "modelNote": "拼接屏按照片外观比例建模，分格数量暂拟；不显示真实监控视频。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-4.9, -0.38, 1.82],
+        "rotationY": 1.5707963267948966,
+        "size": [2.72, 0.1, 1.8]
+      },
+      "portGroups": []
+    }
+  ]
+}

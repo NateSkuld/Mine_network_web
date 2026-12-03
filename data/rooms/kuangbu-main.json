@@ -1,0 +1,565 @@
+{
+  "schemaVersion": 2,
+  "id": "kuangbu-main-room",
+  "areaId": "kuangbu",
+  "areaName": "矿部",
+  "name": "矿部机房",
+  "locationLabel": "矿部 / 办公楼一层",
+  "modelUrl": "/models/kuangbu-main-room.glb",
+  "sourcePhotos": [
+    "IMG_6769.jpeg",
+    "IMG_7043.jpeg",
+    "IMG_6986.jpeg",
+    "IMG_6987.jpeg"
+  ],
+  "dimensionsStatus": "photo-estimate",
+  "roomSizeMetres": [6.2, 4.8, 2.9],
+  "description": "进门左侧为电池柜和 UPS 电源柜；正面五柜从右往左编号 1—5，5 号为较矮黑柜。柜内设备按照片分体暂拟，型号、实际数量、U位和接口布局待逐台确认。彩色跳线仅作外观示意。",
+  "numbering": "right-to-left-facing-racks-from-entrance",
+  "views": {
+    "overview": { "position": [1.4, 2.8, 6.8], "target": [-0.35, 1.15, -0.6] },
+    "entrance": { "position": [2.416195, 1.65, 3.5], "target": [0, 1.15, -1.5] }
+  },
+  "exterior": {
+    "anchorId": "kuangbu-main-room-anchor-v1",
+    "buildingId": "kuangbu-source-cluster--4-2-building",
+    "position": [-4.56, 8.05, -28.57],
+    "size": [1.12, 1.02, 1.3],
+    "rotationY": 0.0644,
+    "status": "screenshot-estimate",
+    "note": "按 2026-09-17 08:22 圈选图和 IMG_7043 外景定位：办公楼内院转角，白车后方首层第一组窗户；室内边界、比例待实测。"
+  },
+  "racks": [
+    {
+      "id": "KB-MAIN-R01",
+      "name": "1号机柜",
+      "number": 1,
+      "units": 42,
+      "sizeMetres": [0.68, 0.85, 2.1],
+      "position": [1.48, 0, -1.55],
+      "style": "silver",
+      "status": "photo-estimate"
+    },
+    {
+      "id": "KB-MAIN-R02",
+      "name": "2号机柜",
+      "number": 2,
+      "units": 42,
+      "sizeMetres": [0.68, 0.85, 2.1],
+      "position": [0.76, 0, -1.55],
+      "style": "silver",
+      "status": "photo-estimate"
+    },
+    {
+      "id": "KB-MAIN-R03",
+      "name": "3号机柜",
+      "number": 3,
+      "units": 42,
+      "sizeMetres": [0.68, 0.85, 2.1],
+      "position": [0.04, 0, -1.55],
+      "style": "graphite",
+      "status": "photo-estimate"
+    },
+    {
+      "id": "KB-MAIN-R04",
+      "name": "4号机柜",
+      "number": 4,
+      "units": 42,
+      "sizeMetres": [0.68, 0.85, 2.1],
+      "position": [-0.68, 0, -1.55],
+      "style": "ivory-red",
+      "status": "photo-estimate"
+    },
+    {
+      "id": "KB-MAIN-R05",
+      "name": "5号机柜",
+      "number": 5,
+      "units": 32,
+      "sizeMetres": [0.6, 0.7, 1.67],
+      "position": [-1.36, 0, -1.55],
+      "style": "black-mesh",
+      "status": "photo-estimate"
+    }
+  ],
+  "powerCabinets": [
+    {
+      "id": "KB-MAIN-BATTERY",
+      "name": "电池柜",
+      "position": [-2.64, 0, 0.93],
+      "rotationY": 1.57079632679,
+      "sizeMetres": [0.8, 0.65, 2.15]
+    },
+    {
+      "id": "KB-MAIN-UPS",
+      "name": "UPS电源柜",
+      "position": [-2.64, 0, 0.07],
+      "rotationY": 1.57079632679,
+      "sizeMetres": [0.8, 0.65, 2.15]
+    }
+  ],
+  "devices": [
+    {
+      "id": "KB-MAIN-R01-SRV01",
+      "rackId": "KB-MAIN-R01",
+      "name": "1号柜 · 智能服务器",
+      "kind": "server",
+      "u": 37,
+      "heightU": 2,
+      "portGroups": [{ "kind": "RJ45", "count": 4 }]
+    },
+    {
+      "id": "KB-MAIN-R01-SRV02",
+      "rackId": "KB-MAIN-R01",
+      "name": "1号柜 · 液体媒服务器",
+      "kind": "server",
+      "u": 33,
+      "heightU": 2,
+      "portGroups": [{ "kind": "RJ45", "count": 4 }]
+    },
+    {
+      "id": "KB-MAIN-R01-SRV03",
+      "rackId": "KB-MAIN-R01",
+      "name": "1号柜 · 中上设备03",
+      "kind": "server",
+      "u": 29,
+      "heightU": 2,
+      "portGroups": [{ "kind": "RJ45", "count": 4 }]
+    },
+    {
+      "id": "KB-MAIN-R01-ST01",
+      "rackId": "KB-MAIN-R01",
+      "name": "1号柜 · 存储外观设备01",
+      "kind": "storage",
+      "u": 24,
+      "heightU": 4,
+      "portGroups": [{ "kind": "RJ45", "count": 4 }]
+    },
+    {
+      "id": "KB-MAIN-R01-ST02",
+      "rackId": "KB-MAIN-R01",
+      "name": "1号柜 · 存储外观设备02",
+      "kind": "storage",
+      "u": 19,
+      "heightU": 4,
+      "portGroups": [{ "kind": "RJ45", "count": 4 }]
+    },
+    {
+      "id": "KB-MAIN-R01-REC01",
+      "rackId": "KB-MAIN-R01",
+      "name": "1号柜 · 录像设备待确认",
+      "kind": "recorder",
+      "u": 16,
+      "heightU": 2,
+      "portGroups": [{ "kind": "RJ45", "count": 4 }]
+    },
+    {
+      "id": "KB-MAIN-R01-SRV04",
+      "rackId": "KB-MAIN-R01",
+      "name": "1号柜 · 下部设备04",
+      "kind": "server",
+      "u": 13,
+      "heightU": 2,
+      "portGroups": [{ "kind": "RJ45", "count": 4 }]
+    },
+    {
+      "id": "KB-MAIN-R01-SRV05",
+      "rackId": "KB-MAIN-R01",
+      "name": "1号柜 · 下部设备05",
+      "kind": "server",
+      "u": 10,
+      "heightU": 2,
+      "portGroups": [{ "kind": "RJ45", "count": 4 }]
+    },
+    {
+      "id": "KB-MAIN-R01-SRV06",
+      "rackId": "KB-MAIN-R01",
+      "name": "1号柜 · 下部设备06",
+      "kind": "server",
+      "u": 7,
+      "heightU": 2,
+      "portGroups": [{ "kind": "RJ45", "count": 4 }]
+    },
+    {
+      "id": "KB-MAIN-R02-SRV01",
+      "rackId": "KB-MAIN-R02",
+      "name": "2号柜 · 上部设备01",
+      "kind": "server",
+      "u": 36,
+      "heightU": 2,
+      "portGroups": [{ "kind": "RJ45", "count": 4 }]
+    },
+    {
+      "id": "KB-MAIN-R02-SRV02",
+      "rackId": "KB-MAIN-R02",
+      "name": "2号柜 · 上部设备02",
+      "kind": "server",
+      "u": 31,
+      "heightU": 2,
+      "portGroups": [{ "kind": "RJ45", "count": 4 }]
+    },
+    {
+      "id": "KB-MAIN-R02-SW01",
+      "rackId": "KB-MAIN-R02",
+      "name": "2号柜 · 交换设备01",
+      "kind": "switch",
+      "u": 28,
+      "heightU": 1,
+      "portGroups": [
+        { "kind": "RJ45", "count": 24 },
+        { "kind": "SFP", "count": 4 }
+      ]
+    },
+    {
+      "id": "KB-MAIN-R02-SW02",
+      "rackId": "KB-MAIN-R02",
+      "name": "2号柜 · 交换设备02",
+      "kind": "switch",
+      "u": 25,
+      "heightU": 1,
+      "portGroups": [
+        { "kind": "RJ45", "count": 24 },
+        { "kind": "SFP", "count": 4 }
+      ]
+    },
+    {
+      "id": "KB-MAIN-R02-SW03",
+      "rackId": "KB-MAIN-R02",
+      "name": "2号柜 · 交换设备03",
+      "kind": "switch",
+      "u": 22,
+      "heightU": 1,
+      "portGroups": [
+        { "kind": "RJ45", "count": 24 },
+        { "kind": "SFP", "count": 4 }
+      ]
+    },
+    {
+      "id": "KB-MAIN-R02-ODF01",
+      "rackId": "KB-MAIN-R02",
+      "name": "2号柜 · 光配组件01",
+      "kind": "patch-panel",
+      "u": 17,
+      "heightU": 2,
+      "portGroups": [{ "kind": "optical", "count": 24 }]
+    },
+    {
+      "id": "KB-MAIN-R02-ODF02",
+      "rackId": "KB-MAIN-R02",
+      "name": "2号柜 · 光配组件02",
+      "kind": "patch-panel",
+      "u": 14,
+      "heightU": 2,
+      "portGroups": [{ "kind": "optical", "count": 24 }]
+    },
+    {
+      "id": "KB-MAIN-R02-ODF03",
+      "rackId": "KB-MAIN-R02",
+      "name": "2号柜 · 光配组件03",
+      "kind": "patch-panel",
+      "u": 10,
+      "heightU": 2,
+      "portGroups": [{ "kind": "optical", "count": 24 }]
+    },
+    {
+      "id": "KB-MAIN-R02-ODF04",
+      "rackId": "KB-MAIN-R02",
+      "name": "2号柜 · 光配组件04",
+      "kind": "patch-panel",
+      "u": 6,
+      "heightU": 2,
+      "portGroups": [{ "kind": "optical", "count": 24 }]
+    },
+    {
+      "id": "KB-MAIN-R02-SW04",
+      "rackId": "KB-MAIN-R02",
+      "name": "2号柜 · 底部交换设备04",
+      "kind": "switch",
+      "u": 3,
+      "heightU": 1,
+      "portGroups": [
+        { "kind": "RJ45", "count": 24 },
+        { "kind": "SFP", "count": 4 }
+      ]
+    },
+    {
+      "id": "KB-MAIN-R03-SEC01",
+      "rackId": "KB-MAIN-R03",
+      "name": "3号柜 · 蓝面板设备01",
+      "kind": "security",
+      "u": 26,
+      "heightU": 1,
+      "portGroups": [
+        { "kind": "RJ45", "count": 8 },
+        { "kind": "SFP", "count": 2 }
+      ]
+    },
+    {
+      "id": "KB-MAIN-R03-SEC02",
+      "rackId": "KB-MAIN-R03",
+      "name": "3号柜 · 蓝面板设备02",
+      "kind": "security",
+      "u": 25,
+      "heightU": 1,
+      "portGroups": [
+        { "kind": "RJ45", "count": 8 },
+        { "kind": "SFP", "count": 2 }
+      ]
+    },
+    {
+      "id": "KB-MAIN-R03-ROUTER",
+      "rackId": "KB-MAIN-R03",
+      "name": "3号柜 · 小型网络设备",
+      "kind": "router",
+      "u": 22,
+      "heightU": 1,
+      "portGroups": [{ "kind": "RJ45", "count": 8 }]
+    },
+    {
+      "id": "KB-MAIN-R03-SW01",
+      "rackId": "KB-MAIN-R03",
+      "name": "3号柜 · 交换设备01",
+      "kind": "switch",
+      "u": 20,
+      "heightU": 1,
+      "portGroups": [
+        { "kind": "RJ45", "count": 48 },
+        { "kind": "SFP", "count": 4 }
+      ]
+    },
+    {
+      "id": "KB-MAIN-R03-SW02",
+      "rackId": "KB-MAIN-R03",
+      "name": "3号柜 · 交换设备02",
+      "kind": "switch",
+      "u": 18,
+      "heightU": 1,
+      "portGroups": [
+        { "kind": "RJ45", "count": 24 },
+        { "kind": "SFP", "count": 4 }
+      ]
+    },
+    {
+      "id": "KB-MAIN-R03-SW03",
+      "rackId": "KB-MAIN-R03",
+      "name": "3号柜 · 交换设备03",
+      "kind": "switch",
+      "u": 16,
+      "heightU": 1,
+      "portGroups": [
+        { "kind": "RJ45", "count": 48 },
+        { "kind": "SFP", "count": 4 }
+      ]
+    },
+    {
+      "id": "KB-MAIN-R03-SW04",
+      "rackId": "KB-MAIN-R03",
+      "name": "3号柜 · 底部交换设备04",
+      "kind": "switch",
+      "u": 7,
+      "heightU": 1,
+      "portGroups": [
+        { "kind": "RJ45", "count": 24 },
+        { "kind": "SFP", "count": 4 }
+      ]
+    },
+    {
+      "id": "KB-MAIN-R03-PWR01",
+      "rackId": "KB-MAIN-R03",
+      "name": "3号柜 · 底部电源设备",
+      "kind": "rack-power",
+      "u": 2,
+      "heightU": 4,
+      "portGroups": [{ "kind": "power", "count": 4 }]
+    },
+    {
+      "id": "KB-MAIN-R04-NET01",
+      "rackId": "KB-MAIN-R04",
+      "name": "4号柜 · 上部网络设备01",
+      "kind": "security",
+      "u": 39,
+      "heightU": 1,
+      "portGroups": [{ "kind": "RJ45", "count": 8 }]
+    },
+    {
+      "id": "KB-MAIN-R04-NET02",
+      "rackId": "KB-MAIN-R04",
+      "name": "4号柜 · 浅色设备02",
+      "kind": "security",
+      "u": 36,
+      "heightU": 2,
+      "portGroups": [{ "kind": "RJ45", "count": 8 }]
+    },
+    {
+      "id": "KB-MAIN-R04-SW01",
+      "rackId": "KB-MAIN-R04",
+      "name": "4号柜 · 交换设备01",
+      "kind": "switch",
+      "u": 33,
+      "heightU": 1,
+      "portGroups": [
+        { "kind": "RJ45", "count": 24 },
+        { "kind": "SFP", "count": 4 }
+      ]
+    },
+    {
+      "id": "KB-MAIN-R04-NET03",
+      "rackId": "KB-MAIN-R04",
+      "name": "4号柜 · 网络设备03",
+      "kind": "security",
+      "u": 30,
+      "heightU": 1,
+      "portGroups": [{ "kind": "RJ45", "count": 8 }]
+    },
+    {
+      "id": "KB-MAIN-R04-NET04",
+      "rackId": "KB-MAIN-R04",
+      "name": "4号柜 · 网络设备04",
+      "kind": "security",
+      "u": 27,
+      "heightU": 2,
+      "portGroups": [{ "kind": "RJ45", "count": 8 }]
+    },
+    {
+      "id": "KB-MAIN-R04-SW02",
+      "rackId": "KB-MAIN-R04",
+      "name": "4号柜 · 交换设备02",
+      "kind": "switch",
+      "u": 25,
+      "heightU": 1,
+      "portGroups": [
+        { "kind": "RJ45", "count": 24 },
+        { "kind": "SFP", "count": 4 }
+      ]
+    },
+    {
+      "id": "KB-MAIN-R04-CH01",
+      "rackId": "KB-MAIN-R04",
+      "name": "4号柜 · 模块化设备机框",
+      "kind": "chassis",
+      "u": 18,
+      "heightU": 6,
+      "portGroups": [{ "kind": "module", "count": 6 }]
+    },
+    {
+      "id": "KB-MAIN-R04-SW03",
+      "rackId": "KB-MAIN-R04",
+      "name": "4号柜 · 下部交换设备03",
+      "kind": "switch",
+      "u": 15,
+      "heightU": 1,
+      "portGroups": [
+        { "kind": "RJ45", "count": 24 },
+        { "kind": "SFP", "count": 4 }
+      ]
+    },
+    {
+      "id": "KB-MAIN-R04-NET05",
+      "rackId": "KB-MAIN-R04",
+      "name": "4号柜 · 下部设备05",
+      "kind": "security",
+      "u": 12,
+      "heightU": 2,
+      "portGroups": [{ "kind": "RJ45", "count": 8 }]
+    },
+    {
+      "id": "KB-MAIN-R04-SW04",
+      "rackId": "KB-MAIN-R04",
+      "name": "4号柜 · 下部交换设备04",
+      "kind": "switch",
+      "u": 10,
+      "heightU": 1,
+      "portGroups": [
+        { "kind": "RJ45", "count": 24 },
+        { "kind": "SFP", "count": 4 }
+      ]
+    },
+    {
+      "id": "KB-MAIN-R04-PWR01",
+      "rackId": "KB-MAIN-R04",
+      "name": "4号柜 · 底部电源设备",
+      "kind": "rack-power",
+      "u": 2,
+      "heightU": 6,
+      "portGroups": [{ "kind": "power", "count": 4 }]
+    },
+    {
+      "id": "KB-MAIN-R05-SW01",
+      "rackId": "KB-MAIN-R05",
+      "name": "5号柜 · 交换设备01",
+      "kind": "switch",
+      "u": 23,
+      "heightU": 1,
+      "portGroups": [
+        { "kind": "RJ45", "count": 24 },
+        { "kind": "SFP", "count": 4 }
+      ]
+    },
+    {
+      "id": "KB-MAIN-R05-NET01",
+      "rackId": "KB-MAIN-R05",
+      "name": "5号柜 · 中部设备01",
+      "kind": "security",
+      "u": 19,
+      "heightU": 2,
+      "portGroups": [{ "kind": "RJ45", "count": 8 }]
+    },
+    {
+      "id": "KB-MAIN-R05-PWR01",
+      "rackId": "KB-MAIN-R05",
+      "name": "5号柜 · 下部电源设备",
+      "kind": "rack-power",
+      "u": 10,
+      "heightU": 4,
+      "portGroups": [{ "kind": "power", "count": 4 }]
+    },
+    {
+      "id": "KB-MAIN-R05-ODF01",
+      "rackId": "KB-MAIN-R05",
+      "name": "5号柜 · 底部配线预留组件",
+      "kind": "patch-panel",
+      "u": 4,
+      "heightU": 1,
+      "portGroups": [{ "kind": "optical", "count": 12 }]
+    },
+    {
+      "id": "KB-MAIN-UPS-CONTROL",
+      "cabinetId": "KB-MAIN-UPS",
+      "name": "UPS控制及供电单元",
+      "kind": "ups",
+      "portGroups": [
+        { "kind": "power", "count": 8 },
+        { "kind": "management", "count": 1 }
+      ]
+    },
+    {
+      "id": "KB-MAIN-BATTERY-BANK",
+      "cabinetId": "KB-MAIN-BATTERY",
+      "name": "电池组及监测单元",
+      "kind": "battery",
+      "portGroups": [
+        { "kind": "power", "count": 2 },
+        { "kind": "management", "count": 1 }
+      ]
+    }
+  ],
+  "devicePolicy": {
+    "status": "photo-placeholder",
+    "note": "柜号和数量按用户确认；柜内设备数量、类型、U位及端口按照片暂拟，不作为现场资产清单。服务器接口放在独立后部接口区，可点击“查看接口面”检查；前置接口待具体型号确认。"
+  },
+  "portPolicy": {
+    "status": "reserved-unverified",
+    "note": "均为可交互预留位；端口数、前后面位置、现场编号和实际业务须逐台补齐。设备管理IP和端口IP分别记录；示意跳线不代表真实连接。",
+    "defaults": {
+      "physicalLabel": null,
+      "ip": null,
+      "peerPortId": null,
+      "linkId": null,
+      "network": null,
+      "system": null,
+      "fiberCore": null
+    }
+  },
+  "deviceRecords": {},
+  "portRecords": {},
+  "links": []
+}

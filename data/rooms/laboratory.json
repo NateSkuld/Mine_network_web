@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "id": "xuanchang-laboratory",
+  "areaId": "xuanchang",
+  "areaName": "选厂",
+  "locationLabel": "选厂 / 化验室",
+  "name": "化验室机柜",
+  "modelUrl": "/models/xuanchang-laboratory.glb",
+  "sourcePhotos": ["IMG_7110.jpeg", "IMG_6978.jpeg", "IMG_6977.jpeg"],
+  "dimensionsStatus": "photo-estimate",
+  "interfaceCutaway": true,
+  "roomSizeMetres": [4.0, 2.7, 3.1],
+  "layoutNote": "蓝色棚下 · 白色实心门机柜 · 金属落地支架\n上层留空，下层设备按照片分件；尺寸及30U暂拟",
+  "description": "依据现场照片还原蓝色棚下的化验室白色机柜、右铰链实心门、三层托盘、导轨和金属支架。下部可见的终端盒、转换组件、网络设备及电源按外观分别建模，上部托盘保留空置。设备身份、数量细分和接口均待核实；预留位不代表实际容量。棚架、波纹板墙、管线、砖墙和花盆仅作环境参考，装饰线缆不是实际链路。",
+  "views": {
+    "overview": {
+      "position": [1.1, 2.35, 3.35],
+      "target": [-0.15, 1.35, -0.55]
+    }
+  },
+  "exterior": {
+    "anchorId": "xuanchang-laboratory-anchor-v1",
+    "buildingId": "xuanchang-level0-235",
+    "position": [10.42, 17.222, -8.49],
+    "size": [0.43, 0.6, 0.65],
+    "rotationY": 0,
+    "status": "screenshot-estimate",
+    "note": "按12:27圈选图定位于带采光条的低矮蓝棚右端、紧邻高蓝顶楼体的接合位置；不是右侧高楼整体，也不是后方红顶房。蓝色全息体覆盖局部棚下空间并略高于棚顶，以便悬停。边界待现场确认。"
+  },
+  "rack": {
+    "id": "XC-HY-R01",
+    "name": "化验室1号机柜",
+    "units": 30,
+    "sizeMetres": [0.65, 0.6, 1.6],
+    "position": [-0.35, 0.36, -0.65],
+    "standHeightMetres": 0.36,
+    "mountType": "stand",
+    "opaqueDoor": true,
+    "defaultDoorOpen": false,
+    "status": "photo-estimate",
+    "mountingSpace": {
+      "unitPitchMetres": 0.04445,
+      "firstUnitCenterMetres": 0.132225,
+      "note": "30U为照片估算，非确认规格。上层和中层托盘空置；现有小设备不是整宽标准U设备，U位仅表示大致高度。"
+    }
+  },
+  "devices": [
+    {
+      "id": "XC-HY-R01-BX01",
+      "name": "左侧白色终端盒",
+      "kind": "terminal-box",
+      "u": 12,
+      "heightU": 4,
+      "model": null,
+      "modelNote": "照片中侧装白色盒体；功能及光口数量未核实，暂留2个光口和1个接入位。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-0.22, 0.02, 0.64],
+        "size": [0.085, 0.16, 0.18],
+        "material": "white"
+      },
+      "portGroups": [
+        { "kind": "optical", "count": 2 },
+        { "kind": "power", "count": 1 }
+      ]
+    },
+    {
+      "id": "XC-HY-R01-BX02",
+      "name": "后部绿色捆扎光纤盒",
+      "kind": "unidentified-box",
+      "u": 11,
+      "heightU": 4,
+      "model": null,
+      "modelNote": "只复原黑盒与绿色捆带外观，身份及内部数量不明；2个光接口是后续录入占位，不确认是接续盒。",
+      "labelSource": "provisional",
+      "geometry": {
+        "position": [0.0, 0.2, 0.66],
+        "size": [0.11, 0.08, 0.19],
+        "material": "black"
+      },
+      "portGroups": [{ "kind": "optical", "count": 2 }]
+    },
+    {
+      "id": "XC-HY-R01-MC01",
+      "name": "下层左侧灰色转换组件",
+      "kind": "converter",
+      "u": 7,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "灰色小设备外观，型号及接口朝向待核实。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [-0.2, -0.06, 0.4],
+        "size": [0.1, 0.15, 0.065],
+        "material": "silver"
+      },
+      "portGroups": [
+        { "kind": "RJ45", "count": 1 },
+        { "kind": "optical", "count": 1 },
+        { "kind": "power", "count": 1 }
+      ]
+    },
+    {
+      "id": "XC-HY-R01-NET01",
+      "name": "下层中央黑色设备",
+      "kind": "compact-network",
+      "u": 7,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "照片托盘中部黑色盒体，身份和容量未知；4电口、2光口和1供电位仅为交互扩展预留。",
+      "labelSource": "provisional",
+      "geometry": {
+        "position": [-0.015, 0.025, 0.405],
+        "size": [0.21, 0.14, 0.075],
+        "material": "black"
+      },
+      "portGroups": [
+        { "kind": "RJ45", "count": 4 },
+        { "kind": "optical", "count": 2 },
+        { "kind": "power", "count": 1 }
+      ]
+    },
+    {
+      "id": "XC-HY-R01-NET02",
+      "name": "下层前侧银色设备",
+      "kind": "compact-network",
+      "u": 7,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "照片前侧银色面板的小型设备；暂留4电口和1供电位，设备名称及实际端口总数待提供。",
+      "labelSource": "provisional",
+      "geometry": {
+        "position": [0.02, -0.155, 0.395],
+        "size": [0.23, 0.09, 0.055],
+        "material": "silver"
+      },
+      "portGroups": [
+        { "kind": "RJ45", "count": 4 },
+        { "kind": "power", "count": 1 }
+      ]
+    },
+    {
+      "id": "XC-HY-R01-MC02",
+      "name": "下层右侧黑色转换组件",
+      "kind": "converter",
+      "u": 7,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "右侧黑色组件按照片暂拟；不从指示灯推断运行状态。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.205, 0.035, 0.405],
+        "size": [0.1, 0.14, 0.075],
+        "material": "black"
+      },
+      "portGroups": [
+        { "kind": "RJ45", "count": 1 },
+        { "kind": "optical", "count": 1 },
+        { "kind": "power", "count": 1 }
+      ]
+    },
+    {
+      "id": "XC-HY-R01-PSU01",
+      "name": "底部金属电源模块",
+      "kind": "power-supply",
+      "u": 1,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "底部金属网孔电源外观；额定值、接线端子和供电回路待核实，2个接线占位不是回路数。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0.115, -0.1, 0.106],
+        "size": [0.23, 0.15, 0.068],
+        "material": "silver"
+      },
+      "portGroups": [{ "kind": "power", "count": 2 }]
+    },
+    {
+      "id": "XC-HY-R01-PDU01",
+      "name": "底部后侧排插",
+      "kind": "power-strip",
+      "u": 1,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "照片线束后可见排插，暂留4个电源接入位置，实际插座数量与供电对象待核实。",
+      "labelSource": "provisional",
+      "geometry": {
+        "position": [0.035, 0.19, 0.092],
+        "size": [0.31, 0.06, 0.04],
+        "material": "white"
+      },
+      "portGroups": [{ "kind": "power", "count": 4 }]
+    },
+    {
+      "id": "XC-HY-R01-ADAPTER01",
+      "name": "底部左侧电源适配器",
+      "kind": "adapter",
+      "u": 1,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "照片左下黑色电源块外观占位，参数待核实。",
+      "labelSource": "provisional",
+      "geometry": {
+        "position": [-0.2, -0.1, 0.102],
+        "size": [0.09, 0.15, 0.06],
+        "material": "black"
+      },
+      "portGroups": [{ "kind": "power", "count": 2 }]
+    },
+    {
+      "id": "XC-HY-R01-ADAPTER02",
+      "name": "底部后侧电源适配器",
+      "kind": "adapter",
+      "u": 1,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "线束下另一黑色组件暂按独立电源块占位，实际身份和数量细分待确认。",
+      "labelSource": "provisional",
+      "geometry": {
+        "position": [-0.185, 0.1, 0.102],
+        "size": [0.1, 0.11, 0.06],
+        "material": "black"
+      },
+      "portGroups": [{ "kind": "power", "count": 2 }]
+    }
+  ],
+  "portPolicy": {
+    "status": "reserved-unverified",
+    "note": "这些接口是后续数据录入的可交互预留位，非现场端口编号或已确认容量；尤其背部捆扎组件、黑色盒体及电源设备的类型与数量须逐台核实。照片跳线仅为外观，不自动建立真实连接。",
+    "defaults": {
+      "physicalLabel": null,
+      "ip": null,
+      "peerPortId": null,
+      "linkId": null,
+      "network": null,
+      "system": null,
+      "fiberCore": null
+    }
+  },
+  "deviceRecords": {},
+  "portRecords": {},
+  "links": []
+}

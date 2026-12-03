@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "status": "awaiting-survey",
+  "coordinateSystem": "site-geographic-wgs84",
+  "areas": {
+    "kuangbu": {
+      "name": "矿部",
+      "position": null,
+      "confidence": "unknown"
+    },
+    "xuanchang": {
+      "name": "选厂",
+      "position": null,
+      "confidence": "unknown"
+    },
+    "weikuangku": {
+      "name": "尾矿库",
+      "position": null,
+      "confidence": "unknown"
+    }
+  },
+  "links": [
+    {
+      "id": "link-dd1-dd2-001",
+      "status": "provisional",
+      "endpoints": [
+        {
+          "areaId": "xuanchang",
+          "roomId": "xuanchang-dispatch-room-1",
+          "deviceId": "XC-DD1-R01-CH01",
+          "portId": "XC-DD1-R01-CH01/module/01"
+        },
+        {
+          "areaId": "kuangbu",
+          "roomId": "kuangbu-main-room",
+          "deviceId": "KB-MAIN-R03-SW01",
+          "portId": "KB-MAIN-R03-SW01/rj45/21"
+        }
+      ]
+    }
+  ]
+}

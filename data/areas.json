@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "defaultAreaId": "kuangbu",
+  "areas": [
+    {
+      "id": "kuangbu",
+      "name": "矿部",
+      "parentAreaId": null,
+      "status": "available",
+      "modelUrl": "/models/kuangbu-source-rect.glb",
+      "previousModelUrl": "/models/kuangbu-source-rebuilt.glb",
+      "previousLayoutStorageKey": "mine-digital-twin:area:kuangbu:layout:original-source:v5",
+      "recoveredModelUrl": "/models/bangongqu-recovered.glb",
+      "recoveredLayoutStorageKey": "mine-digital-twin:area:bangongqu:layout:v2",
+      "archiveStatus": "office-original-source-rect-v6",
+      "layoutStorageKey": "mine-digital-twin:area:kuangbu:layout:original-source-rect:v6",
+      "patchNote": "矿部，生活区及办公楼",
+      "layoutSnapshotUrl": null,
+      "coordinateSystem": "local-y-up-display-units-unverified",
+      "geographicAnchor": null,
+      "networkEndpoints": []
+    },
+    {
+      "id": "xuanchang",
+      "name": "选厂",
+      "parentAreaId": null,
+      "status": "recovered-draft",
+      "modelUrl": "/models/xuanchang-solid-base.glb",
+      "layoutStorageKey": "mine-digital-twin:area:xuanchang:layout:v5-solid-base",
+      "previousModelUrl": "/models/xuanchang-terrain-roads.glb",
+      "previousLayoutStorageKey": "mine-digital-twin:area:xuanchang:layout:v4-terrain-roads",
+      "archiveStatus": "centered-rectangular-solid-base-v5",
+      "displayBase": "rectangular-centered",
+      "frontViewDirection": [0.15, 1.1, -1.1],
+      "topViewAzimuth": 180,
+      "primaryViewBounds": [
+        [-24.52, 5.07, -29.41],
+        [24.52, 23.8, 28.13]
+      ],
+      "primaryViewPadding": 0.86,
+      "patchNote": "采矿，动力，选矿，地质车间等。",
+      "coordinateSystem": "local-y-up-source-units-unverified",
+      "geographicAnchor": null,
+      "networkEndpoints": []
+    },
+    {
+      "id": "weikuangku",
+      "name": "尾矿库",
+      "parentAreaId": null,
+      "status": "recovered-draft",
+      "modelUrl": "/models/weikuangku-solid-base.glb",
+      "previousModelUrl": "/models/weikuangku-recovered.glb",
+      "previousLayoutStorageKey": "mine-digital-twin:area:weikuangku:layout:v2",
+      "archiveStatus": "source-footprint-solid-base-v3",
+      "displayBase": "source-footprint",
+      "layoutStorageKey": "mine-digital-twin:area:weikuangku:layout:v3-solid-base",
+      "patchNote": "尾矿库模型",
+      "coordinateSystem": "local-y-up-source-units-unverified",
+      "geographicAnchor": null,
+      "networkEndpoints": []
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 2,
+  "areaId": "xuanchang",
+  "areaName": "选厂",
+  "dimensionsStatus": "photo-estimate",
+  "interfaceCutaway": true,
+  "cableToggleLabel": "显示 / 隐藏地面盘线",
+  "rackTabOrder": "authored",
+  "portPolicy": {
+    "status": "reserved-unverified",
+    "note": "按照片外观建模；接口仅为交互预留位，数量、现场编号、用途和链路待核实。不表示实时状态。",
+    "defaults": {
+      "physicalLabel": null,
+      "ip": null,
+      "peerPortId": null,
+      "linkId": null,
+      "network": null,
+      "system": null,
+      "fiberCore": null
+    }
+  },
+  "deviceRecords": {},
+  "portRecords": {},
+  "links": [],
+  "id": "xuanchang-dispatch-room-2",
+  "name": "调度室机房2",
+  "locationLabel": "选厂 / 调度室机房2",
+  "modelUrl": "/models/xuanchang-dispatch-room-2.glb",
+  "sourcePhotos": ["IMG_7097.jpeg", "IMG_7098.jpeg", "IMG_7099.jpeg"],
+  "roomSizeMetres": [10, 2.2, 3.2],
+  "layoutNote": "一台黑色玻璃门机柜 · 顶部两台交换机\n中下部保留空置空间，未建真实连线",
+  "description": "依据三张现场照片：狭长机房、外侧独立入口、靠墙黑色玻璃门机柜和顶部两台银色交换机；保留青色门边、导轨、中下部托盘、窗户及侧边辅助电源箱。照片未见交换机接线，中下部为空置，不增加设备。房间长度按总布局暂拟，尺寸、U位、交换机型号与端口数待现场确认。",
+  "views": {
+    "overview": {
+      "position": [0.5, 3.4, 4.2],
+      "target": [-3, 1.1, -0.2]
+    },
+    "entrance": {
+      "position": [-1, 1.75, 0.7],
+      "target": [-3.65, 1.15, -0.5]
+    }
+  },
+  "exterior": {
+    "anchorId": "xuanchang-dispatch-room-2-anchor-v1",
+    "buildingId": "xuanchang-level0-338",
+    "position": [7.99, 17.12204, -3.21],
+    "size": [0.72, 0.4, 0.22],
+    "status": "screenshot-estimate",
+    "note": "按88.png总体布局，机房2位于调度室后方（图上右后窄条），与机房1同属组032短排平顶房；入口位于外端墙。分区位置按截图估算。"
+  },
+  "racks": [
+    {
+      "id": "XC-DD2-R01",
+      "name": "玻璃门网络机柜",
+      "tabLabel": "网络柜",
+      "number": 1,
+      "units": 42,
+      "sizeMetres": [0.68, 0.85, 2.12],
+      "position": [-3.75, 0.03, -0.55],
+      "rotationY": 1.5707963267948966,
+      "defaultDoorOpen": false,
+      "status": "photo-estimate",
+      "shelfHeights": [0.46, 1.03]
+    }
+  ],
+  "devices": [
+    {
+      "id": "XC-DD2-R01-SW01",
+      "rackId": "XC-DD2-R01",
+      "name": "上层交换机",
+      "kind": "switch",
+      "u": 38,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "银色交换机按照片外观建立；暂拟48个RJ45、4个上联接口及1个管理接口，型号与端口类型/编号待核实。照片未见接线。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.11, 1.86],
+        "size": [0.52, 0.46, 0.044]
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 48
+        },
+        {
+          "kind": "SFP",
+          "count": 4
+        },
+        {
+          "kind": "management",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "XC-DD2-R01-SW02",
+      "rackId": "XC-DD2-R01",
+      "name": "下层交换机",
+      "kind": "switch",
+      "u": 35,
+      "heightU": 1,
+      "model": null,
+      "modelNote": "银色交换机按照片外观建立；暂拟48个RJ45、4个上联接口及1个管理接口，型号与端口类型/编号待核实。照片未见接线。",
+      "labelSource": "photo-provisional",
+      "geometry": {
+        "position": [0, -0.11, 1.73],
+        "size": [0.52, 0.46, 0.044]
+      },
+      "portGroups": [
+        {
+          "kind": "RJ45",
+          "count": 48
+        },
+        {
+          "kind": "SFP",
+          "count": 4
+        },
+        {
+          "kind": "management",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

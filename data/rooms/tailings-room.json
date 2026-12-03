@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 2,
+  "id": "weikuangku-machine-room",
+  "name": "尾矿库机房",
+  "areaId": "weikuangku",
+  "areaName": "尾矿库",
+  "locationLabel": "尾矿库 / 值班房机房",
+  "modelUrl": "/models/weikuangku-machine-room.glb",
+  "sourcePhotos": ["IMG_7122.jpeg", "IMG_7120.jpeg", "IMG_7119.jpeg"],
+  "dimensionsStatus": "photo-estimate",
+  "roomSizeMetres": [4.4, 3.6, 2.85],
+  "interfaceCutaway": true,
+  "rackTabOrder": "authored",
+  "assetLabel": "室内设备分组",
+  "frontViewLabel": "当前设备组正面",
+  "cableToggleLabel": "显示 / 隐藏示意线缆",
+  "layoutNote": "左侧16画面大屏 · 单电脑木桌 · 右侧窗边机柜\n尺寸与24U暂拟；指示灯与线缆均为静态外观",
+  "description": "根据IMG_7120和IMG_7119建立室内相对布局：监控大屏在左，单电脑木桌居中，黑色开敞机柜紧邻右侧窗帘，前景保留木桌和黑色座椅。柜内以设备更清楚的IMG_7122为依据，包含两层光纤配线架、录像机、两台光电转换器及两台交换机；IMG_7119中未见两台交换机，照片差异保留待现场核实。柜顶控制盒及黑色辅助电源仅按外观建立；包装盒不当作设备。尺寸、容量、接口类型/数量与真实链路尚待核实。",
+  "views": {
+    "overview": { "position": [-3.5, 3.2, 5.6], "target": [0, 1.25, -0.65] },
+    "entrance": { "position": [-0.8, 1.7, 1.45], "target": [0.05, 1.42, -1.25] }
+  },
+  "exterior": {
+    "anchorId": "weikuangku-machine-room-anchor-v1",
+    "buildingId": "weikuangku-level0-24",
+    "position": [-7.874, 10.08, 32.2],
+    "size": [1.68, 1.28, 0.98],
+    "rotationY": -0.046099814,
+    "status": "screenshot-estimate",
+    "note": "按07:47截图圈选，定位到临水尾矿值班房靠大树的一端；仅新增可点击机房范围，不改变值班房、树木、水体或地形。房间边界按截图估算。"
+  },
+  "racks": [
+    {
+      "id": "WK-JF-R01",
+      "name": "窗边网络机柜",
+      "tabLabel": "网络机柜",
+      "kind": "rack",
+      "number": 1,
+      "units": 24,
+      "sizeMetres": [0.62, 0.65, 1.4],
+      "position": [1.58, 0.06, -1.27],
+      "status": "photo-estimate",
+      "doorStatus": "not-visible-in-photos",
+      "view": { "position": [1.45, 1.1, 0.2], "target": [1.58, 0.83, -1.0] }
+    },
+    {
+      "id": "WK-JF-C01",
+      "name": "木桌电脑工作位",
+      "tabLabel": "电脑工作位",
+      "kind": "console",
+      "sizeMetres": [1.48, 0.66, 1.18],
+      "position": [0.42, 0, -1.26],
+      "view": { "position": [0.2, 1.35, 1.1], "target": [0.42, 0.92, -1.26] }
+    },
+    {
+      "id": "WK-JF-V01",
+      "name": "监控大屏",
+      "tabLabel": "监控大屏",
+      "kind": "display-wall",
+      "sizeMetres": [2.04, 0.18, 2.54],
+      "position": [-1.03, 0, -1.57],
+      "view": { "position": [-1.03, 1.8, 1.25], "target": [-1.03, 1.77, -1.57] }
+    }
+  ],
+  "devices": [
+    {
+      "id": "WK-JF-R01-ODF01",
+      "rackId": "WK-JF-R01",
+      "name": "上层光纤配线架",
+      "kind": "patch",
+      "u": 23,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "蓝色适配器、红色防尘帽按照片建立；暂拟24个光纤接口，适配器规格、编号和实际芯数待核实。",
+      "geometry": {
+        "position": [0, -0.15, 1.265],
+        "size": [0.485, 0.3, 0.075]
+      },
+      "portGroups": [{ "kind": "optical", "count": 24 }]
+    },
+    {
+      "id": "WK-JF-R01-ODF02",
+      "rackId": "WK-JF-R01",
+      "name": "下层光纤配线架",
+      "kind": "patch",
+      "u": 21,
+      "heightU": 2,
+      "model": null,
+      "modelNote": "暂拟24个光纤接口；不把红色防尘帽当作告警，实际端口和芯数待核实。",
+      "geometry": { "position": [0, -0.15, 1.17], "size": [0.485, 0.3, 0.075] },
+      "portGroups": [{ "kind": "optical", "count": 24 }]
+    },
+    {
+      "id": "WK-JF-R01-NVR01",
+      "rackId": "WK-JF-R01",
+      "name": "海康威视录像机",
+      "kind": "recorder",
+      "model": null,
+      "modelNote": "品牌可见、具体型号不清。还原黑色斜纹前面板；背面未拍到，不虚构视频和网络接口。",
+      "geometry": { "position": [0, -0.09, 0.765], "size": [0.46, 0.41, 0.1] },
+      "portGroups": []
+    },
+    {
+      "id": "WK-JF-R01-MC01",
+      "rackId": "WK-JF-R01",
+      "name": "光电转换器1",
+      "kind": "media-converter",
+      "model": null,
+      "modelNote": "依据录像机上方可见灰色小盒，暂拟1个光接口和1个RJ45；型号及连接关系待核实。",
+      "geometry": {
+        "position": [-0.166, -0.15, 0.835],
+        "size": [0.105, 0.12, 0.035]
+      },
+      "portGroups": [
+        { "kind": "optical", "count": 1 },
+        { "kind": "RJ45", "count": 1 }
+      ]
+    },
+    {
+      "id": "WK-JF-R01-MC02",
+      "rackId": "WK-JF-R01",
+      "name": "光电转换器2",
+      "kind": "media-converter",
+      "model": null,
+      "modelNote": "按照片外观建立；暂拟1个光接口和1个RJ45，端口数量、类型、编号待核实。",
+      "geometry": {
+        "position": [-0.048, -0.15, 0.835],
+        "size": [0.105, 0.12, 0.035]
+      },
+      "portGroups": [
+        { "kind": "optical", "count": 1 },
+        { "kind": "RJ45", "count": 1 }
+      ]
+    },
+    {
+      "id": "WK-JF-R01-SW01",
+      "rackId": "WK-JF-R01",
+      "name": "华为上层交换机",
+      "kind": "switch",
+      "model": null,
+      "modelNote": "以IMG_7122为依据。暂拟48个前面板网络接口占位；照片无法可靠区分全部光口/电口，不认定接口类型、速率及型号。IMG_7119未见此设备，现场配置待确认。",
+      "geometry": {
+        "position": [0, -0.09, 0.646],
+        "size": [0.485, 0.41, 0.058]
+      },
+      "portGroups": [{ "kind": "network-slot", "count": 48 }]
+    },
+    {
+      "id": "WK-JF-R01-SW02",
+      "rackId": "WK-JF-R01",
+      "name": "华为下层交换机",
+      "kind": "switch",
+      "model": null,
+      "modelNote": "以IMG_7122为依据，暂拟24个RJ45及4个光口占位，型号、管理口及具体配置待核实；不推断真实链路。",
+      "geometry": {
+        "position": [0, -0.09, 0.542],
+        "size": [0.485, 0.41, 0.058]
+      },
+      "portGroups": [
+        { "kind": "RJ45", "count": 24 },
+        { "kind": "SFP", "count": 4 }
+      ]
+    },
+    {
+      "id": "WK-JF-R01-CTRL01",
+      "rackId": "WK-JF-R01",
+      "name": "柜顶按钮控制盒",
+      "kind": "controller",
+      "model": null,
+      "modelNote": "按照片的灰色箱体、绿色/黄色按钮及旋钮外观建模，控制用途、内部回路未知；静态灯色不表示运行状态。",
+      "geometry": {
+        "position": [-0.075, 0.045, 1.475],
+        "size": [0.33, 0.17, 0.15]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "WK-JF-R01-PWR01",
+      "rackId": "WK-JF-R01",
+      "name": "柜顶黑色辅助电源外观",
+      "kind": "power",
+      "model": null,
+      "modelNote": "柜顶黑色盒按照片外形暂拟，不确认是否为UPS、额定功率及内部连接。",
+      "geometry": { "position": [0.2, 0.095, 1.5], "size": [0.13, 0.19, 0.2] },
+      "portGroups": []
+    },
+    {
+      "id": "WK-JF-C01-PC01",
+      "rackId": "WK-JF-C01",
+      "name": "桌面电脑主机",
+      "kind": "computer",
+      "model": null,
+      "modelNote": "银灰窄塔式电脑外观；主机背面未拍清，不生成接口或IP。",
+      "geometry": {
+        "position": [0.54, 0.08, 0.915],
+        "size": [0.15, 0.31, 0.34]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "WK-JF-C01-M01",
+      "rackId": "WK-JF-C01",
+      "name": "值班电脑显示器",
+      "kind": "monitor",
+      "model": null,
+      "modelNote": "单台桌面显示器、键鼠，屏幕为静态界面示意，不展示人员或系统敏感数据。",
+      "geometry": {
+        "position": [-0.08, 0.1, 1.055],
+        "size": [0.52, 0.042, 0.31]
+      },
+      "portGroups": []
+    },
+    {
+      "id": "WK-JF-V01-D01",
+      "rackId": "WK-JF-V01",
+      "name": "16画面监控大屏",
+      "kind": "video-mosaic",
+      "model": null,
+      "modelNote": "一块大屏内呈现4×4监控分画面，并非16台实体显示器。画面为离线示意，不接入实时视频。",
+      "geometry": { "position": [0, 0, 1.89], "size": [2.04, 0.075, 1.2] },
+      "portGroups": []
+    }
+  ],
+  "portPolicy": {
+    "status": "reserved-unverified",
+    "note": "接口按照片外观暂拟，仅用于后续交互与数据接入。网络接口占位不确定光/电类型；照片线缆不建立真实链路。",
+    "defaults": {
+      "physicalLabel": null,
+      "ip": null,
+      "peerPortId": null,
+      "linkId": null,
+      "network": null,
+      "system": null,
+      "fiberCore": null
+    }
+  },
+  "deviceRecords": {},
+  "portRecords": {},
+  "links": []
+}
